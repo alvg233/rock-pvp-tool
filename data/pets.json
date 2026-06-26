@@ -1,0 +1,7675 @@
+[
+  {
+    "id": 1,
+    "name": "迪莫",
+    "types": [
+      "光"
+    ],
+    "hp": 120,
+    "attack": 80,
+    "defense": 105,
+    "sp_attack": 80,
+    "sp_defense": 105,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/1_迪莫.webp"
+  },
+  {
+    "id": 2,
+    "name": "喵喵",
+    "types": [
+      "草"
+    ],
+    "hp": 65,
+    "attack": 66,
+    "defense": 49,
+    "sp_attack": 66,
+    "sp_defense": 91,
+    "speed": 33,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/2_喵喵.webp"
+  },
+  {
+    "id": 3,
+    "name": "喵呜",
+    "types": [
+      "草"
+    ],
+    "hp": 86,
+    "attack": 87,
+    "defense": 65,
+    "sp_attack": 87,
+    "sp_defense": 121,
+    "speed": 44,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/3_喵呜.webp"
+  },
+  {
+    "id": 4,
+    "name": "叶冕魔力猫",
+    "types": [
+      "草"
+    ],
+    "hp": 131,
+    "attack": 109,
+    "defense": 81,
+    "sp_attack": 109,
+    "sp_defense": 151,
+    "speed": 55,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/4_叶冕魔力猫.webp"
+  },
+  {
+    "id": 4,
+    "name": "魔力猫",
+    "types": [
+      "草"
+    ],
+    "hp": 108,
+    "attack": 109,
+    "defense": 81,
+    "sp_attack": 109,
+    "sp_defense": 151,
+    "speed": 55,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/4_魔力猫.webp"
+  },
+  {
+    "id": 5,
+    "name": "火花",
+    "types": [
+      "火"
+    ],
+    "hp": 70,
+    "attack": 84,
+    "defense": 56,
+    "sp_attack": 37,
+    "sp_defense": 43,
+    "speed": 78,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/5_火花.webp"
+  },
+  {
+    "id": 6,
+    "name": "焰火",
+    "types": [
+      "火"
+    ],
+    "hp": 93,
+    "attack": 111,
+    "defense": 75,
+    "sp_attack": 49,
+    "sp_defense": 58,
+    "speed": 104,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/6_焰火.webp"
+  },
+  {
+    "id": 7,
+    "name": "火神",
+    "types": [
+      "火"
+    ],
+    "hp": 117,
+    "attack": 139,
+    "defense": 94,
+    "sp_attack": 61,
+    "sp_defense": 72,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/7_火神.webp"
+  },
+  {
+    "id": 7,
+    "name": "烈火战神",
+    "types": [
+      "火"
+    ],
+    "hp": 117,
+    "attack": 175,
+    "defense": 94,
+    "sp_attack": 84,
+    "sp_defense": 72,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/7_烈火战神.webp"
+  },
+  {
+    "id": 8,
+    "name": "水蓝蓝",
+    "types": [
+      "水"
+    ],
+    "hp": 75,
+    "attack": 35,
+    "defense": 56,
+    "sp_attack": 76,
+    "sp_defense": 79,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/8_水蓝蓝.webp"
+  },
+  {
+    "id": 9,
+    "name": "波波拉",
+    "types": [
+      "水"
+    ],
+    "hp": 100,
+    "attack": 46,
+    "defense": 75,
+    "sp_attack": 102,
+    "sp_defense": 106,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/9_波波拉.webp"
+  },
+  {
+    "id": 10,
+    "name": "圣水守护",
+    "types": [
+      "水"
+    ],
+    "hp": 125,
+    "attack": 67,
+    "defense": 104,
+    "sp_attack": 141,
+    "sp_defense": 145,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/10_圣水守护.webp"
+  },
+  {
+    "id": 10,
+    "name": "水灵",
+    "types": [
+      "水"
+    ],
+    "hp": 125,
+    "attack": 58,
+    "defense": 94,
+    "sp_attack": 127,
+    "sp_defense": 132,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/10_水灵.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉国王",
+    "types": [
+      "普通"
+    ],
+    "hp": 136,
+    "attack": 135,
+    "defense": 79,
+    "sp_attack": 50,
+    "sp_defense": 64,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉国王.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（急急急鸭）",
+    "types": [
+      "普通"
+    ],
+    "hp": 130,
+    "attack": 95,
+    "defense": 55,
+    "sp_attack": 35,
+    "sp_defense": 45,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（急急急鸭）.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（燃了鸭）",
+    "types": [
+      "普通"
+    ],
+    "hp": 108,
+    "attack": 89,
+    "defense": 74,
+    "sp_attack": 41,
+    "sp_defense": 48,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（燃了鸭）.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（等一等鸭）",
+    "types": [
+      "普通"
+    ],
+    "hp": 137,
+    "attack": 35,
+    "defense": 46,
+    "sp_attack": 94,
+    "sp_defense": 57,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（等一等鸭）.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（紧实的样子）",
+    "types": [
+      "普通"
+    ],
+    "hp": 136,
+    "attack": 35,
+    "defense": 45,
+    "sp_attack": 95,
+    "sp_defense": 55,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（紧实的样子）.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（蓬松的样子）",
+    "types": [
+      "普通"
+    ],
+    "hp": 136,
+    "attack": 95,
+    "defense": 55,
+    "sp_attack": 35,
+    "sp_defense": 45,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（蓬松的样子）.webp"
+  },
+  {
+    "id": 11,
+    "name": "鸭吉吉（起来鸭）",
+    "types": [
+      "普通"
+    ],
+    "hp": 107,
+    "attack": 53,
+    "defense": 80,
+    "sp_attack": 125,
+    "sp_defense": 113,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/11_鸭吉吉（起来鸭）.webp"
+  },
+  {
+    "id": 12,
+    "name": "板板壳（本来的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 67,
+    "attack": 28,
+    "defense": 64,
+    "sp_attack": 72,
+    "sp_defense": 81,
+    "speed": 45,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/12_板板壳（本来的样子）.webp"
+  },
+  {
+    "id": 12,
+    "name": "板板壳（蜕皮时的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 88,
+    "attack": 24,
+    "defense": 56,
+    "sp_attack": 72,
+    "sp_defense": 59,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/12_板板壳（蜕皮时的样子）.webp"
+  },
+  {
+    "id": 13,
+    "name": "咔咔壳（本来的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 90,
+    "attack": 37,
+    "defense": 85,
+    "sp_attack": 96,
+    "sp_defense": 107,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/13_咔咔壳（本来的样子）.webp"
+  },
+  {
+    "id": 13,
+    "name": "咔咔壳（蜕皮时的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 117,
+    "attack": 31,
+    "defense": 75,
+    "sp_attack": 96,
+    "sp_defense": 79,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/13_咔咔壳（蜕皮时的样子）.webp"
+  },
+  {
+    "id": 14,
+    "name": "水泡壳（本来的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 112,
+    "attack": 46,
+    "defense": 107,
+    "sp_attack": 120,
+    "sp_defense": 134,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/14_水泡壳（本来的样子）.webp"
+  },
+  {
+    "id": 14,
+    "name": "水泡壳（蜕皮时的样子）",
+    "types": [
+      "水"
+    ],
+    "hp": 146,
+    "attack": 39,
+    "defense": 93,
+    "sp_attack": 121,
+    "sp_defense": 98,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/14_水泡壳（蜕皮时的样子）.webp"
+  },
+  {
+    "id": 15,
+    "name": "锥尾羊",
+    "types": [
+      "幽"
+    ],
+    "hp": 67,
+    "attack": 66,
+    "defense": 72,
+    "sp_attack": 29,
+    "sp_defense": 49,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/15_锥尾羊.webp"
+  },
+  {
+    "id": 16,
+    "name": "铃兰羊",
+    "types": [
+      "幽"
+    ],
+    "hp": 89,
+    "attack": 89,
+    "defense": 96,
+    "sp_attack": 39,
+    "sp_defense": 65,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/16_铃兰羊.webp"
+  },
+  {
+    "id": 17,
+    "name": "花影羚羊",
+    "types": [
+      "幽",
+      "恶"
+    ],
+    "hp": 112,
+    "attack": 111,
+    "defense": 120,
+    "sp_attack": 48,
+    "sp_defense": 81,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/17_花影羚羊.webp"
+  },
+  {
+    "id": 18,
+    "name": "雪绒鸟（夏天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 59,
+    "attack": 80,
+    "defense": 58,
+    "sp_attack": 32,
+    "sp_defense": 41,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/18_雪绒鸟（夏天的样子）.webp"
+  },
+  {
+    "id": 18,
+    "name": "雪绒鸟（春天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 56,
+    "attack": 77,
+    "defense": 58,
+    "sp_attack": 26,
+    "sp_defense": 49,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/18_雪绒鸟（春天的样子）.webp"
+  },
+  {
+    "id": 18,
+    "name": "雪绒鸟（本来的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 54,
+    "attack": 77,
+    "defense": 65,
+    "sp_attack": 33,
+    "sp_defense": 44,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/18_雪绒鸟（本来的样子）.webp"
+  },
+  {
+    "id": 18,
+    "name": "雪绒鸟（秋天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 54,
+    "attack": 76,
+    "defense": 59,
+    "sp_attack": 25,
+    "sp_defense": 51,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/18_雪绒鸟（秋天的样子）.webp"
+  },
+  {
+    "id": 19,
+    "name": "冬羽雀（夏天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 79,
+    "attack": 107,
+    "defense": 77,
+    "sp_attack": 43,
+    "sp_defense": 55,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/19_冬羽雀（夏天的样子）.webp"
+  },
+  {
+    "id": 19,
+    "name": "冬羽雀（春天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 75,
+    "attack": 103,
+    "defense": 78,
+    "sp_attack": 35,
+    "sp_defense": 65,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/19_冬羽雀（春天的样子）.webp"
+  },
+  {
+    "id": 19,
+    "name": "冬羽雀（本来的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 72,
+    "attack": 103,
+    "defense": 86,
+    "sp_attack": 44,
+    "sp_defense": 59,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/19_冬羽雀（本来的样子）.webp"
+  },
+  {
+    "id": 19,
+    "name": "冬羽雀（秋天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 72,
+    "attack": 102,
+    "defense": 78,
+    "sp_attack": 34,
+    "sp_defense": 68,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/19_冬羽雀（秋天的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "岚鸟（夏天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 99,
+    "attack": 133,
+    "defense": 96,
+    "sp_attack": 54,
+    "sp_defense": 69,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_岚鸟（夏天的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "岚鸟（春天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 93,
+    "attack": 128,
+    "defense": 97,
+    "sp_attack": 44,
+    "sp_defense": 81,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_岚鸟（春天的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "岚鸟（本来的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 128,
+    "defense": 108,
+    "sp_attack": 55,
+    "sp_defense": 74,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_岚鸟（本来的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "岚鸟（秋天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 127,
+    "defense": 98,
+    "sp_attack": 42,
+    "sp_defense": 85,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_岚鸟（秋天的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "霜翼领主（夏天的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 99,
+    "attack": 147,
+    "defense": 96,
+    "sp_attack": 62,
+    "sp_defense": 69,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_霜翼领主（夏天的样子）.webp"
+  },
+  {
+    "id": 20,
+    "name": "霜翼领主（本来的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 142,
+    "defense": 108,
+    "sp_attack": 63,
+    "sp_defense": 74,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/20_霜翼领主（本来的样子）.webp"
+  },
+  {
+    "id": 21,
+    "name": "小灵菇",
+    "types": [
+      "幽"
+    ],
+    "hp": 67,
+    "attack": 59,
+    "defense": 62,
+    "sp_attack": 59,
+    "sp_defense": 82,
+    "speed": 45,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/21_小灵菇.webp"
+  },
+  {
+    "id": 22,
+    "name": "幻灵菇",
+    "types": [
+      "幽",
+      "草"
+    ],
+    "hp": 89,
+    "attack": 79,
+    "defense": 83,
+    "sp_attack": 79,
+    "sp_defense": 109,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/22_幻灵菇.webp"
+  },
+  {
+    "id": 23,
+    "name": "幻影灵菇",
+    "types": [
+      "幽",
+      "草"
+    ],
+    "hp": 111,
+    "attack": 98,
+    "defense": 103,
+    "sp_attack": 98,
+    "sp_defense": 136,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/23_幻影灵菇.webp"
+  },
+  {
+    "id": 24,
+    "name": "石肤蜥（本来的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 69,
+    "attack": 54,
+    "defense": 65,
+    "sp_attack": 53,
+    "sp_defense": 45,
+    "speed": 57,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/24_石肤蜥（本来的样子）.webp"
+  },
+  {
+    "id": 24,
+    "name": "石肤蜥（球球尾巴的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 68,
+    "attack": 54,
+    "defense": 64,
+    "sp_attack": 53,
+    "sp_defense": 44,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/24_石肤蜥（球球尾巴的样子）.webp"
+  },
+  {
+    "id": 25,
+    "name": "石刺蜥（本来的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 92,
+    "attack": 72,
+    "defense": 87,
+    "sp_attack": 71,
+    "sp_defense": 60,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/25_石刺蜥（本来的样子）.webp"
+  },
+  {
+    "id": 25,
+    "name": "石刺蜥（球球尾巴的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 91,
+    "attack": 72,
+    "defense": 85,
+    "sp_attack": 71,
+    "sp_defense": 59,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/25_石刺蜥（球球尾巴的样子）.webp"
+  },
+  {
+    "id": 26,
+    "name": "石冠王蜥（本来的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 115,
+    "attack": 89,
+    "defense": 109,
+    "sp_attack": 89,
+    "sp_defense": 75,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/26_石冠王蜥（本来的样子）.webp"
+  },
+  {
+    "id": 26,
+    "name": "石冠王蜥（球球尾巴的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 113,
+    "attack": 90,
+    "defense": 106,
+    "sp_attack": 89,
+    "sp_defense": 74,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/26_石冠王蜥（球球尾巴的样子）.webp"
+  },
+  {
+    "id": 27,
+    "name": "布是石",
+    "types": [
+      "地"
+    ],
+    "hp": 72,
+    "attack": 81,
+    "defense": 95,
+    "sp_attack": 29,
+    "sp_defense": 90,
+    "speed": 42,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/27_布是石.webp"
+  },
+  {
+    "id": 28,
+    "name": "布是岩",
+    "types": [
+      "地"
+    ],
+    "hp": 96,
+    "attack": 108,
+    "defense": 127,
+    "sp_attack": 39,
+    "sp_defense": 120,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/28_布是岩.webp"
+  },
+  {
+    "id": 29,
+    "name": "布克棱岩",
+    "types": [
+      "地"
+    ],
+    "hp": 120,
+    "attack": 135,
+    "defense": 159,
+    "sp_attack": 49,
+    "sp_defense": 150,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/29_布克棱岩.webp"
+  },
+  {
+    "id": 29,
+    "name": "迷嶂布莱克",
+    "types": [
+      "地"
+    ],
+    "hp": 125,
+    "attack": 139,
+    "defense": 164,
+    "sp_attack": 52,
+    "sp_defense": 154,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/29_迷嶂布莱克.webp"
+  },
+  {
+    "id": 30,
+    "name": "恶魔叮",
+    "types": [
+      "恶",
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 100,
+    "defense": 80,
+    "sp_attack": 42,
+    "sp_defense": 56,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/30_恶魔叮.webp"
+  },
+  {
+    "id": 31,
+    "name": "叮叮恶魔",
+    "types": [
+      "恶",
+      "翼"
+    ],
+    "hp": 117,
+    "attack": 125,
+    "defense": 103,
+    "sp_attack": 53,
+    "sp_defense": 73,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/31_叮叮恶魔.webp"
+  },
+  {
+    "id": 32,
+    "name": "毛毛",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 32,
+    "attack": 28,
+    "defense": 40,
+    "sp_attack": 28,
+    "sp_defense": 40,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/32_毛毛.webp"
+  },
+  {
+    "id": 33,
+    "name": "爬爬",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 42,
+    "attack": 37,
+    "defense": 53,
+    "sp_attack": 37,
+    "sp_defense": 53,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/33_爬爬.webp"
+  },
+  {
+    "id": 34,
+    "name": "化蝶（喵喵的样子）",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 49,
+    "attack": 47,
+    "defense": 67,
+    "sp_attack": 41,
+    "sp_defense": 67,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/34_化蝶（喵喵的样子）.webp"
+  },
+  {
+    "id": 34,
+    "name": "化蝶（奇丽花的样子）",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 55,
+    "attack": 46,
+    "defense": 62,
+    "sp_attack": 44,
+    "sp_defense": 65,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/34_化蝶（奇丽花的样子）.webp"
+  },
+  {
+    "id": 34,
+    "name": "化蝶（平常的样子）",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 53,
+    "attack": 46,
+    "defense": 66,
+    "sp_attack": 46,
+    "sp_defense": 66,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/34_化蝶（平常的样子）.webp"
+  },
+  {
+    "id": 34,
+    "name": "化蝶（幽冥眼的样子）",
+    "types": [
+      "虫",
+      "萌"
+    ],
+    "hp": 43,
+    "attack": 42,
+    "defense": 67,
+    "sp_attack": 42,
+    "sp_defense": 70,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/34_化蝶（幽冥眼的样子）.webp"
+  },
+  {
+    "id": 35,
+    "name": "幻影荆棘",
+    "types": [
+      "幽",
+      "草"
+    ],
+    "hp": 113,
+    "attack": 96,
+    "defense": 66,
+    "sp_attack": 96,
+    "sp_defense": 125,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/35_幻影荆棘.webp"
+  },
+  {
+    "id": 35,
+    "name": "幽影树",
+    "types": [
+      "幽",
+      "草"
+    ],
+    "hp": 111,
+    "attack": 96,
+    "defense": 65,
+    "sp_attack": 96,
+    "sp_defense": 123,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/35_幽影树.webp"
+  },
+  {
+    "id": 36,
+    "name": "小鼠獭",
+    "types": [
+      "普通",
+      "水"
+    ],
+    "hp": 73,
+    "attack": 57,
+    "defense": 60,
+    "sp_attack": 57,
+    "sp_defense": 60,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/36_小鼠獭.webp"
+  },
+  {
+    "id": 37,
+    "name": "燕尾獭",
+    "types": [
+      "普通",
+      "水"
+    ],
+    "hp": 97,
+    "attack": 77,
+    "defense": 81,
+    "sp_attack": 77,
+    "sp_defense": 81,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/37_燕尾獭.webp"
+  },
+  {
+    "id": 38,
+    "name": "卷胡巨獭",
+    "types": [
+      "普通",
+      "水"
+    ],
+    "hp": 121,
+    "attack": 96,
+    "defense": 101,
+    "sp_attack": 96,
+    "sp_defense": 101,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/38_卷胡巨獭.webp"
+  },
+  {
+    "id": 39,
+    "name": "矿晶虫",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 79,
+    "attack": 77,
+    "defense": 102,
+    "sp_attack": 81,
+    "sp_defense": 75,
+    "speed": 52,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/39_矿晶虫.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（星彩榴石的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 97,
+    "attack": 101,
+    "defense": 128,
+    "sp_attack": 101,
+    "sp_defense": 91,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（星彩榴石的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（火山琉璃的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 97,
+    "attack": 97,
+    "defense": 132,
+    "sp_attack": 101,
+    "sp_defense": 91,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（火山琉璃的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（烧蓝黄金的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 95,
+    "attack": 97,
+    "defense": 130,
+    "sp_attack": 102,
+    "sp_defense": 91,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（烧蓝黄金的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（莲花刚玉的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 94,
+    "attack": 97,
+    "defense": 137,
+    "sp_attack": 101,
+    "sp_defense": 91,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（莲花刚玉的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（蓝锥矿的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 99,
+    "attack": 97,
+    "defense": 124,
+    "sp_attack": 107,
+    "sp_defense": 91,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（蓝锥矿的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "晶石蜗（西瓜碧玺的样子）",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 99,
+    "attack": 96,
+    "defense": 128,
+    "sp_attack": 101,
+    "sp_defense": 94,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_晶石蜗（西瓜碧玺的样子）.webp"
+  },
+  {
+    "id": 40,
+    "name": "钻石蜗",
+    "types": [
+      "光",
+      "地"
+    ],
+    "hp": 93,
+    "attack": 96,
+    "defense": 124,
+    "sp_attack": 101,
+    "sp_defense": 91,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/40_钻石蜗.webp"
+  },
+  {
+    "id": 41,
+    "name": "奇丽草",
+    "types": [
+      "草"
+    ],
+    "hp": 67,
+    "attack": 69,
+    "defense": 73,
+    "sp_attack": 69,
+    "sp_defense": 57,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/41_奇丽草.webp"
+  },
+  {
+    "id": 42,
+    "name": "奇丽叶",
+    "types": [
+      "草"
+    ],
+    "hp": 90,
+    "attack": 92,
+    "defense": 97,
+    "sp_attack": 92,
+    "sp_defense": 76,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/42_奇丽叶.webp"
+  },
+  {
+    "id": 43,
+    "name": "奇丽果",
+    "types": [
+      "草"
+    ],
+    "hp": 112,
+    "attack": 128,
+    "defense": 133,
+    "sp_attack": 128,
+    "sp_defense": 105,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/43_奇丽果.webp"
+  },
+  {
+    "id": 43,
+    "name": "奇丽花",
+    "types": [
+      "草"
+    ],
+    "hp": 112,
+    "attack": 115,
+    "defense": 121,
+    "sp_attack": 115,
+    "sp_defense": 95,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/43_奇丽花.webp"
+  },
+  {
+    "id": 44,
+    "name": "丢丢（沙地附近的样子）",
+    "types": [
+      "草",
+      "地"
+    ],
+    "hp": 44,
+    "attack": 42,
+    "defense": 55,
+    "sp_attack": 12,
+    "sp_defense": 43,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/44_丢丢（沙地附近的样子）.webp"
+  },
+  {
+    "id": 44,
+    "name": "丢丢（草地附近的样子）",
+    "types": [
+      "草"
+    ],
+    "hp": 44,
+    "attack": 45,
+    "defense": 49,
+    "sp_attack": 12,
+    "sp_defense": 40,
+    "speed": 78,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/44_丢丢（草地附近的样子）.webp"
+  },
+  {
+    "id": 44,
+    "name": "丢丢（雪山附近的样子）",
+    "types": [
+      "草",
+      "冰"
+    ],
+    "hp": 46,
+    "attack": 41,
+    "defense": 48,
+    "sp_attack": 8,
+    "sp_defense": 44,
+    "speed": 81,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/44_丢丢（雪山附近的样子）.webp"
+  },
+  {
+    "id": 45,
+    "name": "卡卡虫（沙地附近的样子）",
+    "types": [
+      "草",
+      "地"
+    ],
+    "hp": 58,
+    "attack": 56,
+    "defense": 74,
+    "sp_attack": 16,
+    "sp_defense": 57,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/45_卡卡虫（沙地附近的样子）.webp"
+  },
+  {
+    "id": 45,
+    "name": "卡卡虫（草地附近的样子）",
+    "types": [
+      "草"
+    ],
+    "hp": 59,
+    "attack": 60,
+    "defense": 65,
+    "sp_attack": 16,
+    "sp_defense": 53,
+    "speed": 104,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/45_卡卡虫（草地附近的样子）.webp"
+  },
+  {
+    "id": 45,
+    "name": "卡卡虫（雪山附近的样子）",
+    "types": [
+      "草",
+      "冰"
+    ],
+    "hp": 62,
+    "attack": 54,
+    "defense": 64,
+    "sp_attack": 11,
+    "sp_defense": 58,
+    "speed": 108,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/45_卡卡虫（雪山附近的样子）.webp"
+  },
+  {
+    "id": 46,
+    "name": "卡瓦重（沙地附近的样子）",
+    "types": [
+      "草",
+      "地"
+    ],
+    "hp": 73,
+    "attack": 70,
+    "defense": 92,
+    "sp_attack": 20,
+    "sp_defense": 71,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/46_卡瓦重（沙地附近的样子）.webp"
+  },
+  {
+    "id": 46,
+    "name": "卡瓦重（草地附近的样子）",
+    "types": [
+      "草"
+    ],
+    "hp": 74,
+    "attack": 75,
+    "defense": 81,
+    "sp_attack": 20,
+    "sp_defense": 67,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/46_卡瓦重（草地附近的样子）.webp"
+  },
+  {
+    "id": 46,
+    "name": "卡瓦重（雪山附近的样子）",
+    "types": [
+      "草",
+      "冰"
+    ],
+    "hp": 77,
+    "attack": 68,
+    "defense": 79,
+    "sp_attack": 14,
+    "sp_defense": 73,
+    "speed": 135,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/46_卡瓦重（雪山附近的样子）.webp"
+  },
+  {
+    "id": 47,
+    "name": "护主犬",
+    "types": [
+      "火"
+    ],
+    "hp": 68,
+    "attack": 103,
+    "defense": 81,
+    "sp_attack": 37,
+    "sp_defense": 66,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/47_护主犬.webp"
+  },
+  {
+    "id": 48,
+    "name": "音速犬",
+    "types": [
+      "火"
+    ],
+    "hp": 85,
+    "attack": 128,
+    "defense": 101,
+    "sp_attack": 46,
+    "sp_defense": 82,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/48_音速犬.webp"
+  },
+  {
+    "id": 48,
+    "name": "风暴战犬",
+    "types": [
+      "火"
+    ],
+    "hp": 85,
+    "attack": 128,
+    "defense": 101,
+    "sp_attack": 46,
+    "sp_defense": 82,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/48_风暴战犬.webp"
+  },
+  {
+    "id": 49,
+    "name": "绿耳松鼠",
+    "types": [
+      "普通"
+    ],
+    "hp": 69,
+    "attack": 50,
+    "defense": 67,
+    "sp_attack": 47,
+    "sp_defense": 52,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/49_绿耳松鼠.webp"
+  },
+  {
+    "id": 50,
+    "name": "抱枕松鼠",
+    "types": [
+      "普通"
+    ],
+    "hp": 92,
+    "attack": 67,
+    "defense": 89,
+    "sp_attack": 63,
+    "sp_defense": 70,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/50_抱枕松鼠.webp"
+  },
+  {
+    "id": 51,
+    "name": "蹦床松鼠",
+    "types": [
+      "普通"
+    ],
+    "hp": 114,
+    "attack": 84,
+    "defense": 111,
+    "sp_attack": 79,
+    "sp_defense": 87,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/51_蹦床松鼠.webp"
+  },
+  {
+    "id": 52,
+    "name": "嘟嘟煲",
+    "types": [
+      "毒"
+    ],
+    "hp": 110,
+    "attack": 29,
+    "defense": 71,
+    "sp_attack": 82,
+    "sp_defense": 83,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/52_嘟嘟煲.webp"
+  },
+  {
+    "id": 53,
+    "name": "嘟嘟锅",
+    "types": [
+      "毒"
+    ],
+    "hp": 137,
+    "attack": 36,
+    "defense": 89,
+    "sp_attack": 102,
+    "sp_defense": 104,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/53_嘟嘟锅.webp"
+  },
+  {
+    "id": 54,
+    "name": "小灵面",
+    "types": [
+      "幽"
+    ],
+    "hp": 55,
+    "attack": 30,
+    "defense": 59,
+    "sp_attack": 72,
+    "sp_defense": 81,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/54_小灵面.webp"
+  },
+  {
+    "id": 55,
+    "name": "暗影灵面（睁眼的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 74,
+    "attack": 40,
+    "defense": 78,
+    "sp_attack": 96,
+    "sp_defense": 108,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/55_暗影灵面（睁眼的样子）.webp"
+  },
+  {
+    "id": 55,
+    "name": "暗影灵面（闭眼的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 84,
+    "attack": 30,
+    "defense": 83,
+    "sp_attack": 96,
+    "sp_defense": 88,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/55_暗影灵面（闭眼的样子）.webp"
+  },
+  {
+    "id": 56,
+    "name": "幽冥眼（睁眼的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 92,
+    "attack": 50,
+    "defense": 98,
+    "sp_attack": 120,
+    "sp_defense": 135,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/56_幽冥眼（睁眼的样子）.webp"
+  },
+  {
+    "id": 56,
+    "name": "幽冥眼（闭眼的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 105,
+    "attack": 38,
+    "defense": 104,
+    "sp_attack": 120,
+    "sp_defense": 110,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/56_幽冥眼（闭眼的样子）.webp"
+  },
+  {
+    "id": 57,
+    "name": "梦游（穿旧睡衣的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 90,
+    "attack": 52,
+    "defense": 60,
+    "sp_attack": 125,
+    "sp_defense": 74,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/57_梦游（穿旧睡衣的样子）.webp"
+  },
+  {
+    "id": 57,
+    "name": "梦游（穿星星睡衣的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 93,
+    "attack": 57,
+    "defense": 56,
+    "sp_attack": 130,
+    "sp_defense": 74,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/57_梦游（穿星星睡衣的样子）.webp"
+  },
+  {
+    "id": 58,
+    "name": "梦悠悠（穿旧睡衣的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 113,
+    "attack": 65,
+    "defense": 75,
+    "sp_attack": 157,
+    "sp_defense": 93,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/58_梦悠悠（穿旧睡衣的样子）.webp"
+  },
+  {
+    "id": 58,
+    "name": "梦悠悠（穿星星睡衣的样子）",
+    "types": [
+      "幽"
+    ],
+    "hp": 117,
+    "attack": 71,
+    "defense": 70,
+    "sp_attack": 162,
+    "sp_defense": 92,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/58_梦悠悠（穿星星睡衣的样子）.webp"
+  },
+  {
+    "id": 59,
+    "name": "兽花蕾",
+    "types": [
+      "光",
+      "草"
+    ],
+    "hp": 70,
+    "attack": 79,
+    "defense": 70,
+    "sp_attack": 82,
+    "sp_defense": 97,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/59_兽花蕾.webp"
+  },
+  {
+    "id": 60,
+    "name": "伏地兽",
+    "types": [
+      "普通"
+    ],
+    "hp": 95,
+    "attack": 56,
+    "defense": 70,
+    "sp_attack": 25,
+    "sp_defense": 41,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/60_伏地兽.webp"
+  },
+  {
+    "id": 61,
+    "name": "贪食鼹",
+    "types": [
+      "普通"
+    ],
+    "hp": 126,
+    "attack": 74,
+    "defense": 94,
+    "sp_attack": 33,
+    "sp_defense": 54,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/61_贪食鼹.webp"
+  },
+  {
+    "id": 62,
+    "name": "巨噬针鼹",
+    "types": [
+      "普通"
+    ],
+    "hp": 158,
+    "attack": 93,
+    "defense": 117,
+    "sp_attack": 41,
+    "sp_defense": 68,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/62_巨噬针鼹.webp"
+  },
+  {
+    "id": 63,
+    "name": "蹦蹦种子（彩玉球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 62,
+    "attack": 61,
+    "defense": 44,
+    "sp_attack": 66,
+    "sp_defense": 63,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/63_蹦蹦种子（彩玉球形态）.webp"
+  },
+  {
+    "id": 63,
+    "name": "蹦蹦种子（海神球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 60,
+    "attack": 64,
+    "defense": 44,
+    "sp_attack": 66,
+    "sp_defense": 63,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/63_蹦蹦种子（海神球形态）.webp"
+  },
+  {
+    "id": 63,
+    "name": "蹦蹦种子（短毛球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 57,
+    "attack": 62,
+    "defense": 48,
+    "sp_attack": 66,
+    "sp_defense": 67,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/63_蹦蹦种子（短毛球形态）.webp"
+  },
+  {
+    "id": 63,
+    "name": "蹦蹦种子（象牙球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 59,
+    "attack": 60,
+    "defense": 44,
+    "sp_attack": 66,
+    "sp_defense": 63,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/63_蹦蹦种子（象牙球形态）.webp"
+  },
+  {
+    "id": 64,
+    "name": "蹦蹦草（彩玉球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 83,
+    "attack": 81,
+    "defense": 59,
+    "sp_attack": 87,
+    "sp_defense": 84,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/64_蹦蹦草（彩玉球形态）.webp"
+  },
+  {
+    "id": 64,
+    "name": "蹦蹦草（海神球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 80,
+    "attack": 85,
+    "defense": 59,
+    "sp_attack": 88,
+    "sp_defense": 84,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/64_蹦蹦草（海神球形态）.webp"
+  },
+  {
+    "id": 64,
+    "name": "蹦蹦草（短毛球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 76,
+    "attack": 82,
+    "defense": 64,
+    "sp_attack": 87,
+    "sp_defense": 90,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/64_蹦蹦草（短毛球形态）.webp"
+  },
+  {
+    "id": 65,
+    "name": "蹦蹦果",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 100,
+    "attack": 87,
+    "defense": 73,
+    "sp_attack": 90,
+    "sp_defense": 105,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/65_蹦蹦果.webp"
+  },
+  {
+    "id": 65,
+    "name": "蹦蹦花（彩玉球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 103,
+    "attack": 101,
+    "defense": 73,
+    "sp_attack": 109,
+    "sp_defense": 105,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/65_蹦蹦花（彩玉球形态）.webp"
+  },
+  {
+    "id": 65,
+    "name": "蹦蹦花（海神球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 100,
+    "attack": 107,
+    "defense": 73,
+    "sp_attack": 110,
+    "sp_defense": 105,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/65_蹦蹦花（海神球形态）.webp"
+  },
+  {
+    "id": 65,
+    "name": "蹦蹦花（短毛球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 95,
+    "attack": 103,
+    "defense": 80,
+    "sp_attack": 109,
+    "sp_defense": 112,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/65_蹦蹦花（短毛球形态）.webp"
+  },
+  {
+    "id": 65,
+    "name": "蹦蹦花（象牙球形态）",
+    "types": [
+      "草",
+      "毒"
+    ],
+    "hp": 99,
+    "attack": 100,
+    "defense": 73,
+    "sp_attack": 110,
+    "sp_defense": 106,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/65_蹦蹦花（象牙球形态）.webp"
+  },
+  {
+    "id": 66,
+    "name": "电咩咩",
+    "types": [
+      "电"
+    ],
+    "hp": 47,
+    "attack": 49,
+    "defense": 55,
+    "sp_attack": 49,
+    "sp_defense": 57,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/66_电咩咩.webp"
+  },
+  {
+    "id": 67,
+    "name": "粉咩咩",
+    "types": [
+      "电"
+    ],
+    "hp": 62,
+    "attack": 66,
+    "defense": 73,
+    "sp_attack": 66,
+    "sp_defense": 76,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/67_粉咩咩.webp"
+  },
+  {
+    "id": 68,
+    "name": "电球咩咩",
+    "types": [
+      "电"
+    ],
+    "hp": 78,
+    "attack": 82,
+    "defense": 91,
+    "sp_attack": 82,
+    "sp_defense": 95,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/68_电球咩咩.webp"
+  },
+  {
+    "id": 69,
+    "name": "蒲公英",
+    "types": [
+      "草",
+      "萌"
+    ],
+    "hp": 89,
+    "attack": 99,
+    "defense": 103,
+    "sp_attack": 94,
+    "sp_defense": 78,
+    "speed": 52,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/69_蒲公英.webp"
+  },
+  {
+    "id": 70,
+    "name": "蒲公英娃娃",
+    "types": [
+      "草",
+      "萌"
+    ],
+    "hp": 111,
+    "attack": 123,
+    "defense": 129,
+    "sp_attack": 117,
+    "sp_defense": 97,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/70_蒲公英娃娃.webp"
+  },
+  {
+    "id": 71,
+    "name": "伊贝儿",
+    "types": [
+      "草"
+    ],
+    "hp": 85,
+    "attack": 73,
+    "defense": 76,
+    "sp_attack": 71,
+    "sp_defense": 76,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/71_伊贝儿.webp"
+  },
+  {
+    "id": 72,
+    "name": "伊贝粉粉",
+    "types": [
+      "草"
+    ],
+    "hp": 106,
+    "attack": 91,
+    "defense": 95,
+    "sp_attack": 89,
+    "sp_defense": 95,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/72_伊贝粉粉.webp"
+  },
+  {
+    "id": 73,
+    "name": "白发懒人",
+    "types": [
+      "普通"
+    ],
+    "hp": 86,
+    "attack": 94,
+    "defense": 81,
+    "sp_attack": 38,
+    "sp_defense": 66,
+    "speed": 45,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/73_白发懒人.webp"
+  },
+  {
+    "id": 74,
+    "name": "动力猿",
+    "types": [
+      "普通",
+      "武"
+    ],
+    "hp": 115,
+    "attack": 125,
+    "defense": 108,
+    "sp_attack": 51,
+    "sp_defense": 88,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/74_动力猿.webp"
+  },
+  {
+    "id": 75,
+    "name": "瞌睡王",
+    "types": [
+      "普通",
+      "武"
+    ],
+    "hp": 144,
+    "attack": 157,
+    "defense": 135,
+    "sp_attack": 64,
+    "sp_defense": 110,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/75_瞌睡王.webp"
+  },
+  {
+    "id": 76,
+    "name": "海盔虫（本来的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 71,
+    "attack": 25,
+    "defense": 46,
+    "sp_attack": 59,
+    "sp_defense": 66,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/76_海盔虫（本来的样子）.webp"
+  },
+  {
+    "id": 76,
+    "name": "海盔虫（磨损的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 70,
+    "attack": 25,
+    "defense": 44,
+    "sp_attack": 60,
+    "sp_defense": 64,
+    "speed": 63,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/76_海盔虫（磨损的样子）.webp"
+  },
+  {
+    "id": 77,
+    "name": "刺盔虫（本来的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 94,
+    "attack": 33,
+    "defense": 61,
+    "sp_attack": 79,
+    "sp_defense": 88,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/77_刺盔虫（本来的样子）.webp"
+  },
+  {
+    "id": 77,
+    "name": "刺盔虫（磨损的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 94,
+    "attack": 33,
+    "defense": 59,
+    "sp_attack": 80,
+    "sp_defense": 85,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/77_刺盔虫（磨损的样子）.webp"
+  },
+  {
+    "id": 78,
+    "name": "千棘海针",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 118,
+    "attack": 32,
+    "defense": 94,
+    "sp_attack": 85,
+    "sp_defense": 133,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/78_千棘海针.webp"
+  },
+  {
+    "id": 78,
+    "name": "千棘盔（本来的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 118,
+    "attack": 41,
+    "defense": 76,
+    "sp_attack": 99,
+    "sp_defense": 111,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/78_千棘盔（本来的样子）.webp"
+  },
+  {
+    "id": 78,
+    "name": "千棘盔（磨损的样子）",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 117,
+    "attack": 41,
+    "defense": 74,
+    "sp_attack": 100,
+    "sp_defense": 107,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/78_千棘盔（磨损的样子）.webp"
+  },
+  {
+    "id": 79,
+    "name": "菊花梨",
+    "types": [
+      "萌"
+    ],
+    "hp": 106,
+    "attack": 49,
+    "defense": 77,
+    "sp_attack": 116,
+    "sp_defense": 115,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/79_菊花梨.webp"
+  },
+  {
+    "id": 80,
+    "name": "小星光（星光能量的样子）",
+    "types": [
+      "电"
+    ],
+    "hp": 60,
+    "attack": 81,
+    "defense": 72,
+    "sp_attack": 85,
+    "sp_defense": 88,
+    "speed": 108,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/80_小星光（星光能量的样子）.webp"
+  },
+  {
+    "id": 80,
+    "name": "小星光（月光能量的样子）",
+    "types": [
+      "电",
+      "光"
+    ],
+    "hp": 64,
+    "attack": 76,
+    "defense": 72,
+    "sp_attack": 85,
+    "sp_defense": 96,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/80_小星光（月光能量的样子）.webp"
+  },
+  {
+    "id": 81,
+    "name": "星光狮（星光能量的样子）",
+    "types": [
+      "电"
+    ],
+    "hp": 75,
+    "attack": 101,
+    "defense": 90,
+    "sp_attack": 106,
+    "sp_defense": 110,
+    "speed": 135,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/81_星光狮（星光能量的样子）.webp"
+  },
+  {
+    "id": 81,
+    "name": "星光狮（月光能量的样子）",
+    "types": [
+      "电",
+      "光"
+    ],
+    "hp": 80,
+    "attack": 95,
+    "defense": 90,
+    "sp_attack": 107,
+    "sp_defense": 120,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/81_星光狮（月光能量的样子）.webp"
+  },
+  {
+    "id": 82,
+    "name": "一窝蜂",
+    "types": [
+      "虫",
+      "翼"
+    ],
+    "hp": 87,
+    "attack": 32,
+    "defense": 27,
+    "sp_attack": 29,
+    "sp_defense": 27,
+    "speed": 26,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/82_一窝蜂.webp"
+  },
+  {
+    "id": 83,
+    "name": "黄蜂后",
+    "types": [
+      "虫",
+      "翼"
+    ],
+    "hp": 116,
+    "attack": 43,
+    "defense": 36,
+    "sp_attack": 39,
+    "sp_defense": 36,
+    "speed": 35,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/83_黄蜂后.webp"
+  },
+  {
+    "id": 84,
+    "name": "女王蜂",
+    "types": [
+      "虫",
+      "翼"
+    ],
+    "hp": 145,
+    "attack": 50,
+    "defense": 42,
+    "sp_attack": 45,
+    "sp_defense": 42,
+    "speed": 40,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/84_女王蜂.webp"
+  },
+  {
+    "id": 84,
+    "name": "花魁蜂后",
+    "types": [
+      "虫",
+      "翼"
+    ],
+    "hp": 145,
+    "attack": 54,
+    "defense": 45,
+    "sp_attack": 49,
+    "sp_defense": 45,
+    "speed": 44,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/84_花魁蜂后.webp"
+  },
+  {
+    "id": 85,
+    "name": "小夜",
+    "types": [
+      "恶"
+    ],
+    "hp": 60,
+    "attack": 69,
+    "defense": 62,
+    "sp_attack": 63,
+    "sp_defense": 51,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/85_小夜.webp"
+  },
+  {
+    "id": 86,
+    "name": "紫夜",
+    "types": [
+      "恶"
+    ],
+    "hp": 80,
+    "attack": 92,
+    "defense": 83,
+    "sp_attack": 84,
+    "sp_defense": 68,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/86_紫夜.webp"
+  },
+  {
+    "id": 87,
+    "name": "朔夜伊芙",
+    "types": [
+      "恶"
+    ],
+    "hp": 100,
+    "attack": 115,
+    "defense": 104,
+    "sp_attack": 105,
+    "sp_defense": 85,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/87_朔夜伊芙.webp"
+  },
+  {
+    "id": 88,
+    "name": "乖乖鹄",
+    "types": [
+      "翼",
+      "水"
+    ],
+    "hp": 75,
+    "attack": 57,
+    "defense": 83,
+    "sp_attack": 52,
+    "sp_defense": 58,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/88_乖乖鹄.webp"
+  },
+  {
+    "id": 89,
+    "name": "蓝珠天鹅",
+    "types": [
+      "翼",
+      "水"
+    ],
+    "hp": 100,
+    "attack": 76,
+    "defense": 110,
+    "sp_attack": 69,
+    "sp_defense": 78,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/89_蓝珠天鹅.webp"
+  },
+  {
+    "id": 90,
+    "name": "翠顶夫人",
+    "types": [
+      "翼",
+      "水"
+    ],
+    "hp": 125,
+    "attack": 95,
+    "defense": 138,
+    "sp_attack": 86,
+    "sp_defense": 97,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/90_翠顶夫人.webp"
+  },
+  {
+    "id": 91,
+    "name": "黑羽夫人",
+    "types": [
+      "翼",
+      "恶"
+    ],
+    "hp": 132,
+    "attack": 93,
+    "defense": 130,
+    "sp_attack": 87,
+    "sp_defense": 90,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/91_黑羽夫人.webp"
+  },
+  {
+    "id": 92,
+    "name": "锤头鹳",
+    "types": [
+      "翼",
+      "水"
+    ],
+    "hp": 128,
+    "attack": 77,
+    "defense": 101,
+    "sp_attack": 75,
+    "sp_defense": 81,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/92_锤头鹳.webp"
+  },
+  {
+    "id": 93,
+    "name": "绿草精灵",
+    "types": [
+      "草",
+      "幻"
+    ],
+    "hp": 79,
+    "attack": 35,
+    "defense": 87,
+    "sp_attack": 89,
+    "sp_defense": 111,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/93_绿草精灵.webp"
+  },
+  {
+    "id": 94,
+    "name": "魔草巫灵",
+    "types": [
+      "草",
+      "幻"
+    ],
+    "hp": 99,
+    "attack": 43,
+    "defense": 109,
+    "sp_attack": 112,
+    "sp_defense": 139,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/94_魔草巫灵.webp"
+  },
+  {
+    "id": 95,
+    "name": "记忆石",
+    "types": [
+      "地"
+    ],
+    "hp": 112,
+    "attack": 108,
+    "defense": 141,
+    "sp_attack": 97,
+    "sp_defense": 79,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/95_记忆石.webp"
+  },
+  {
+    "id": 96,
+    "name": "咔咔羽毛",
+    "types": [
+      "翼",
+      "普通"
+    ],
+    "hp": 58,
+    "attack": 68,
+    "defense": 61,
+    "sp_attack": 66,
+    "sp_defense": 53,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/96_咔咔羽毛.webp"
+  },
+  {
+    "id": 97,
+    "name": "咔咔雀",
+    "types": [
+      "翼",
+      "普通"
+    ],
+    "hp": 78,
+    "attack": 91,
+    "defense": 81,
+    "sp_attack": 88,
+    "sp_defense": 71,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/97_咔咔雀.webp"
+  },
+  {
+    "id": 98,
+    "name": "咔咔鸟",
+    "types": [
+      "翼",
+      "普通"
+    ],
+    "hp": 97,
+    "attack": 114,
+    "defense": 101,
+    "sp_attack": 110,
+    "sp_defense": 89,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/98_咔咔鸟.webp"
+  },
+  {
+    "id": 99,
+    "name": "小草虫",
+    "types": [
+      "虫",
+      "草"
+    ],
+    "hp": 73,
+    "attack": 40,
+    "defense": 50,
+    "sp_attack": 43,
+    "sp_defense": 57,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/99_小草虫.webp"
+  },
+  {
+    "id": 100,
+    "name": "草衣虫",
+    "types": [
+      "虫",
+      "草"
+    ],
+    "hp": 97,
+    "attack": 53,
+    "defense": 67,
+    "sp_attack": 57,
+    "sp_defense": 75,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/100_草衣虫.webp"
+  },
+  {
+    "id": 101,
+    "name": "花衣蝶",
+    "types": [
+      "虫",
+      "草"
+    ],
+    "hp": 122,
+    "attack": 67,
+    "defense": 84,
+    "sp_attack": 72,
+    "sp_defense": 94,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/101_花衣蝶.webp"
+  },
+  {
+    "id": 102,
+    "name": "绿翼鸟",
+    "types": [
+      "萌",
+      "翼"
+    ],
+    "hp": 52,
+    "attack": 68,
+    "defense": 56,
+    "sp_attack": 20,
+    "sp_defense": 53,
+    "speed": 81,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/102_绿翼鸟.webp"
+  },
+  {
+    "id": 103,
+    "name": "魔翼鸟",
+    "types": [
+      "萌",
+      "翼"
+    ],
+    "hp": 70,
+    "attack": 91,
+    "defense": 75,
+    "sp_attack": 27,
+    "sp_defense": 70,
+    "speed": 108,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/103_魔翼鸟.webp"
+  },
+  {
+    "id": 104,
+    "name": "魔眷鸟",
+    "types": [
+      "萌",
+      "翼"
+    ],
+    "hp": 87,
+    "attack": 113,
+    "defense": 94,
+    "sp_attack": 34,
+    "sp_defense": 88,
+    "speed": 135,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/104_魔眷鸟.webp"
+  },
+  {
+    "id": 105,
+    "name": "阿米亚特",
+    "types": [
+      "地"
+    ],
+    "hp": 64,
+    "attack": 95,
+    "defense": 67,
+    "sp_attack": 47,
+    "sp_defense": 42,
+    "speed": 45,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/105_阿米亚特.webp"
+  },
+  {
+    "id": 106,
+    "name": "阿米樱",
+    "types": [
+      "地"
+    ],
+    "hp": 86,
+    "attack": 127,
+    "defense": 89,
+    "sp_attack": 62,
+    "sp_defense": 56,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/106_阿米樱.webp"
+  },
+  {
+    "id": 107,
+    "name": "罗隐",
+    "types": [
+      "地",
+      "恶"
+    ],
+    "hp": 107,
+    "attack": 159,
+    "defense": 112,
+    "sp_attack": 78,
+    "sp_defense": 70,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/107.webp"
+  },
+  {
+    "id": 108,
+    "name": "风铃鲨",
+    "types": [
+      "水",
+      "翼"
+    ],
+    "hp": 54,
+    "attack": 59,
+    "defense": 63,
+    "sp_attack": 59,
+    "sp_defense": 63,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/108_风铃鲨.webp"
+  },
+  {
+    "id": 109,
+    "name": "蓝蝶鲨",
+    "types": [
+      "水",
+      "翼"
+    ],
+    "hp": 72,
+    "attack": 78,
+    "defense": 84,
+    "sp_attack": 78,
+    "sp_defense": 84,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/109_蓝蝶鲨.webp"
+  },
+  {
+    "id": 110,
+    "name": "彩蝶鲨",
+    "types": [
+      "水",
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 98,
+    "defense": 105,
+    "sp_attack": 98,
+    "sp_defense": 105,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/110_彩蝶鲨.webp"
+  },
+  {
+    "id": 110,
+    "name": "神谕鲨",
+    "types": [
+      "水",
+      "翼"
+    ],
+    "hp": 90,
+    "attack": 98,
+    "defense": 105,
+    "sp_attack": 98,
+    "sp_defense": 105,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/110_神谕鲨.webp"
+  },
+  {
+    "id": 111,
+    "name": "石石",
+    "types": [
+      "地"
+    ],
+    "hp": 76,
+    "attack": 79,
+    "defense": 101,
+    "sp_attack": 79,
+    "sp_defense": 56,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/111_石石.webp"
+  },
+  {
+    "id": 112,
+    "name": "巨灵石",
+    "types": [
+      "地",
+      "幽"
+    ],
+    "hp": 95,
+    "attack": 99,
+    "defense": 126,
+    "sp_attack": 99,
+    "sp_defense": 70,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/112_巨灵石.webp"
+  },
+  {
+    "id": 113,
+    "name": "仪使者",
+    "types": [
+      "地",
+      "幻"
+    ],
+    "hp": 64,
+    "attack": 50,
+    "defense": 69,
+    "sp_attack": 54,
+    "sp_defense": 71,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/113_仪使者.webp"
+  },
+  {
+    "id": 114,
+    "name": "仪式之星",
+    "types": [
+      "地",
+      "幻"
+    ],
+    "hp": 85,
+    "attack": 67,
+    "defense": 92,
+    "sp_attack": 71,
+    "sp_defense": 95,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/114_仪式之星.webp"
+  },
+  {
+    "id": 115,
+    "name": "仪式巨像",
+    "types": [
+      "地",
+      "幻"
+    ],
+    "hp": 106,
+    "attack": 84,
+    "defense": 115,
+    "sp_attack": 89,
+    "sp_defense": 119,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/115_仪式巨像.webp"
+  },
+  {
+    "id": 115,
+    "name": "祭礼巨像",
+    "types": [
+      "地",
+      "幻"
+    ],
+    "hp": 106,
+    "attack": 96,
+    "defense": 115,
+    "sp_attack": 101,
+    "sp_defense": 119,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/115_祭礼巨像.webp"
+  },
+  {
+    "id": 116,
+    "name": "小独角兽",
+    "types": [
+      "光"
+    ],
+    "hp": 79,
+    "attack": 48,
+    "defense": 62,
+    "sp_attack": 129,
+    "sp_defense": 74,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/116_小独角兽.webp"
+  },
+  {
+    "id": 117,
+    "name": "彩虹独角兽",
+    "types": [
+      "光"
+    ],
+    "hp": 99,
+    "attack": 78,
+    "defense": 77,
+    "sp_attack": 192,
+    "sp_defense": 92,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/117_彩虹独角兽.webp"
+  },
+  {
+    "id": 117,
+    "name": "白金独角兽",
+    "types": [
+      "光"
+    ],
+    "hp": 99,
+    "attack": 61,
+    "defense": 77,
+    "sp_attack": 161,
+    "sp_defense": 92,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/117_白金独角兽.webp"
+  },
+  {
+    "id": 118,
+    "name": "旋叶虫（枯叶的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 57,
+    "attack": 15,
+    "defense": 61,
+    "sp_attack": 67,
+    "sp_defense": 52,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/118_旋叶虫（枯叶的样子）.webp"
+  },
+  {
+    "id": 118,
+    "name": "旋叶虫（金黄的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 56,
+    "attack": 15,
+    "defense": 63,
+    "sp_attack": 65,
+    "sp_defense": 55,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/118_旋叶虫（金黄的样子）.webp"
+  },
+  {
+    "id": 119,
+    "name": "蓬叶虫（枯叶的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 76,
+    "attack": 20,
+    "defense": 82,
+    "sp_attack": 89,
+    "sp_defense": 70,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/119_蓬叶虫（枯叶的样子）.webp"
+  },
+  {
+    "id": 119,
+    "name": "蓬叶虫（金黄的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 74,
+    "attack": 19,
+    "defense": 84,
+    "sp_attack": 87,
+    "sp_defense": 73,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/119_蓬叶虫（金黄的样子）.webp"
+  },
+  {
+    "id": 120,
+    "name": "风滚暮虫（枯叶的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 95,
+    "attack": 25,
+    "defense": 102,
+    "sp_attack": 111,
+    "sp_defense": 87,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/120_风滚暮虫（枯叶的样子）.webp"
+  },
+  {
+    "id": 120,
+    "name": "风滚暮虫（金黄的样子）",
+    "types": [
+      "普通",
+      "虫"
+    ],
+    "hp": 93,
+    "attack": 24,
+    "defense": 105,
+    "sp_attack": 109,
+    "sp_defense": 91,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/120_风滚暮虫（金黄的样子）.webp"
+  },
+  {
+    "id": 121,
+    "name": "小黑猫",
+    "types": [
+      "普通"
+    ],
+    "hp": 119,
+    "attack": 42,
+    "defense": 72,
+    "sp_attack": 99,
+    "sp_defense": 103,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/121_小黑猫.webp"
+  },
+  {
+    "id": 122,
+    "name": "黑猫密探",
+    "types": [
+      "普通"
+    ],
+    "hp": 149,
+    "attack": 65,
+    "defense": 90,
+    "sp_attack": 143,
+    "sp_defense": 129,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/122_黑猫密探.webp"
+  },
+  {
+    "id": 122,
+    "name": "黑猫巫师",
+    "types": [
+      "普通"
+    ],
+    "hp": 149,
+    "attack": 53,
+    "defense": 90,
+    "sp_attack": 124,
+    "sp_defense": 129,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/122_黑猫巫师.webp"
+  },
+  {
+    "id": 123,
+    "name": "忽幽狸",
+    "types": [
+      "幽",
+      "毒"
+    ],
+    "hp": 78,
+    "attack": 87,
+    "defense": 84,
+    "sp_attack": 84,
+    "sp_defense": 56,
+    "speed": 104,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/123_忽幽狸.webp"
+  },
+  {
+    "id": 124,
+    "name": "影狸",
+    "types": [
+      "幽",
+      "毒"
+    ],
+    "hp": 97,
+    "attack": 109,
+    "defense": 105,
+    "sp_attack": 105,
+    "sp_defense": 70,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/124_影狸.webp"
+  },
+  {
+    "id": 125,
+    "name": "多多",
+    "types": [
+      "毒",
+      "地"
+    ],
+    "hp": 51,
+    "attack": 53,
+    "defense": 80,
+    "sp_attack": 53,
+    "sp_defense": 44,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/125_多多.webp"
+  },
+  {
+    "id": 126,
+    "name": "多啦多",
+    "types": [
+      "毒",
+      "地"
+    ],
+    "hp": 68,
+    "attack": 70,
+    "defense": 107,
+    "sp_attack": 70,
+    "sp_defense": 59,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/126_多啦多.webp"
+  },
+  {
+    "id": 127,
+    "name": "古啦多",
+    "types": [
+      "毒",
+      "地"
+    ],
+    "hp": 85,
+    "attack": 88,
+    "defense": 134,
+    "sp_attack": 88,
+    "sp_defense": 74,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/127_古啦多.webp"
+  },
+  {
+    "id": 128,
+    "name": "哭哭菇",
+    "types": [
+      "幻"
+    ],
+    "hp": 74,
+    "attack": 38,
+    "defense": 30,
+    "sp_attack": 41,
+    "sp_defense": 60,
+    "speed": 36,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/128_哭哭菇.webp"
+  },
+  {
+    "id": 129,
+    "name": "怖须菇",
+    "types": [
+      "幻"
+    ],
+    "hp": 99,
+    "attack": 50,
+    "defense": 40,
+    "sp_attack": 55,
+    "sp_defense": 80,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/129_怖须菇.webp"
+  },
+  {
+    "id": 130,
+    "name": "怖哭菇",
+    "types": [
+      "幻"
+    ],
+    "hp": 124,
+    "attack": 63,
+    "defense": 50,
+    "sp_attack": 69,
+    "sp_defense": 100,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/130_怖哭菇.webp"
+  },
+  {
+    "id": 131,
+    "name": "恶魔狼",
+    "types": [
+      "恶"
+    ],
+    "hp": 115,
+    "attack": 114,
+    "defense": 91,
+    "sp_attack": 45,
+    "sp_defense": 63,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/131_恶魔狼.webp"
+  },
+  {
+    "id": 131,
+    "name": "恶魔狼王",
+    "types": [
+      "恶"
+    ],
+    "hp": 115,
+    "attack": 121,
+    "defense": 91,
+    "sp_attack": 50,
+    "sp_defense": 63,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/131_恶魔狼王.webp"
+  },
+  {
+    "id": 132,
+    "name": "小电企鹅",
+    "types": [
+      "冰",
+      "电"
+    ],
+    "hp": 75,
+    "attack": 45,
+    "defense": 59,
+    "sp_attack": 101,
+    "sp_defense": 87,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/132_小电企鹅.webp"
+  },
+  {
+    "id": 133,
+    "name": "电企鹅",
+    "types": [
+      "冰",
+      "电"
+    ],
+    "hp": 94,
+    "attack": 56,
+    "defense": 73,
+    "sp_attack": 126,
+    "sp_defense": 109,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/133_电企鹅.webp"
+  },
+  {
+    "id": 134,
+    "name": "雪豆丁",
+    "types": [
+      "冰"
+    ],
+    "hp": 97,
+    "attack": 104,
+    "defense": 83,
+    "sp_attack": 47,
+    "sp_defense": 62,
+    "speed": 36,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/134_雪豆丁.webp"
+  },
+  {
+    "id": 135,
+    "name": "雪蛮人",
+    "types": [
+      "冰"
+    ],
+    "hp": 130,
+    "attack": 139,
+    "defense": 111,
+    "sp_attack": 63,
+    "sp_defense": 83,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/135_雪蛮人.webp"
+  },
+  {
+    "id": 136,
+    "name": "雪巨人",
+    "types": [
+      "冰"
+    ],
+    "hp": 162,
+    "attack": 174,
+    "defense": 139,
+    "sp_attack": 79,
+    "sp_defense": 104,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/136_雪巨人.webp"
+  },
+  {
+    "id": 137,
+    "name": "呼呼猪",
+    "types": [
+      "冰",
+      "地"
+    ],
+    "hp": 98,
+    "attack": 95,
+    "defense": 88,
+    "sp_attack": 33,
+    "sp_defense": 81,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/137_呼呼猪.webp"
+  },
+  {
+    "id": 138,
+    "name": "獠牙猪",
+    "types": [
+      "冰",
+      "地"
+    ],
+    "hp": 123,
+    "attack": 119,
+    "defense": 110,
+    "sp_attack": 41,
+    "sp_defense": 101,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/138_獠牙猪.webp"
+  },
+  {
+    "id": 139,
+    "name": "雪娃娃",
+    "types": [
+      "冰"
+    ],
+    "hp": 56,
+    "attack": 67,
+    "defense": 63,
+    "sp_attack": 67,
+    "sp_defense": 63,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/139_雪娃娃.webp"
+  },
+  {
+    "id": 140,
+    "name": "冰封怨灵",
+    "types": [
+      "冰"
+    ],
+    "hp": 75,
+    "attack": 90,
+    "defense": 84,
+    "sp_attack": 90,
+    "sp_defense": 84,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/140_冰封怨灵.webp"
+  },
+  {
+    "id": 141,
+    "name": "雪灵",
+    "types": [
+      "冰"
+    ],
+    "hp": 94,
+    "attack": 112,
+    "defense": 105,
+    "sp_attack": 112,
+    "sp_defense": 105,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/141_雪灵.webp"
+  },
+  {
+    "id": 142,
+    "name": "大耳帽兜",
+    "types": [
+      "冰",
+      "萌"
+    ],
+    "hp": 78,
+    "attack": 62,
+    "defense": 39,
+    "sp_attack": 59,
+    "sp_defense": 78,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/142_大耳帽兜.webp"
+  },
+  {
+    "id": 143,
+    "name": "帽兜娃娃",
+    "types": [
+      "冰",
+      "萌"
+    ],
+    "hp": 104,
+    "attack": 83,
+    "defense": 52,
+    "sp_attack": 78,
+    "sp_defense": 104,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/143_帽兜娃娃.webp"
+  },
+  {
+    "id": 144,
+    "name": "雪影冰灵",
+    "types": [
+      "冰",
+      "萌"
+    ],
+    "hp": 130,
+    "attack": 120,
+    "defense": 66,
+    "sp_attack": 114,
+    "sp_defense": 130,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/144_雪影冰灵.webp"
+  },
+  {
+    "id": 144,
+    "name": "雪影娃娃",
+    "types": [
+      "冰",
+      "萌"
+    ],
+    "hp": 130,
+    "attack": 103,
+    "defense": 66,
+    "sp_attack": 98,
+    "sp_defense": 130,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/144_雪影娃娃.webp"
+  },
+  {
+    "id": 145,
+    "name": "权杖-Ⅱ",
+    "types": [
+      "机械"
+    ],
+    "hp": 82,
+    "attack": 84,
+    "defense": 109,
+    "sp_attack": 78,
+    "sp_defense": 109,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/145_权杖-Ⅱ.webp"
+  },
+  {
+    "id": 146,
+    "name": "权杖-Ⅴ",
+    "types": [
+      "机械"
+    ],
+    "hp": 103,
+    "attack": 105,
+    "defense": 136,
+    "sp_attack": 97,
+    "sp_defense": 136,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/146_权杖-Ⅴ.webp"
+  },
+  {
+    "id": 147,
+    "name": "灵狐",
+    "types": [
+      "火",
+      "冰"
+    ],
+    "hp": 69,
+    "attack": 52,
+    "defense": 50,
+    "sp_attack": 52,
+    "sp_defense": 64,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/147_灵狐.webp"
+  },
+  {
+    "id": 148,
+    "name": "九尾狐",
+    "types": [
+      "火",
+      "冰"
+    ],
+    "hp": 92,
+    "attack": 70,
+    "defense": 67,
+    "sp_attack": 70,
+    "sp_defense": 86,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/148_九尾狐.webp"
+  },
+  {
+    "id": 149,
+    "name": "尖嘴狐仙",
+    "types": [
+      "火",
+      "冰"
+    ],
+    "hp": 115,
+    "attack": 87,
+    "defense": 84,
+    "sp_attack": 87,
+    "sp_defense": 107,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/149_尖嘴狐仙.webp"
+  },
+  {
+    "id": 150,
+    "name": "里奥",
+    "types": [
+      "翼"
+    ],
+    "hp": 79,
+    "attack": 65,
+    "defense": 77,
+    "sp_attack": 65,
+    "sp_defense": 50,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/150_里奥.webp"
+  },
+  {
+    "id": 151,
+    "name": "灵羽勇士",
+    "types": [
+      "翼"
+    ],
+    "hp": 105,
+    "attack": 87,
+    "defense": 102,
+    "sp_attack": 87,
+    "sp_defense": 66,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/151_灵羽勇士.webp"
+  },
+  {
+    "id": 152,
+    "name": "圣羽翼王",
+    "types": [
+      "翼"
+    ],
+    "hp": 132,
+    "attack": 109,
+    "defense": 128,
+    "sp_attack": 109,
+    "sp_defense": 83,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/152_圣羽翼王.webp"
+  },
+  {
+    "id": 153,
+    "name": "松仔",
+    "types": [
+      "草",
+      "武"
+    ],
+    "hp": 63,
+    "attack": 83,
+    "defense": 77,
+    "sp_attack": 34,
+    "sp_defense": 60,
+    "speed": 63,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/153_松仔.webp"
+  },
+  {
+    "id": 154,
+    "name": "松叶羊",
+    "types": [
+      "草",
+      "武"
+    ],
+    "hp": 84,
+    "attack": 111,
+    "defense": 102,
+    "sp_attack": 46,
+    "sp_defense": 80,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/154_松叶羊.webp"
+  },
+  {
+    "id": 155,
+    "name": "针叶巡林",
+    "types": [
+      "草",
+      "武"
+    ],
+    "hp": 105,
+    "attack": 139,
+    "defense": 128,
+    "sp_attack": 57,
+    "sp_defense": 100,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/155_针叶巡林.webp"
+  },
+  {
+    "id": 156,
+    "name": "小勇狮",
+    "types": [
+      "火",
+      "武"
+    ],
+    "hp": 82,
+    "attack": 31,
+    "defense": 53,
+    "sp_attack": 66,
+    "sp_defense": 78,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/156_小勇狮.webp"
+  },
+  {
+    "id": 157,
+    "name": "炽焰狮",
+    "types": [
+      "火",
+      "武"
+    ],
+    "hp": 110,
+    "attack": 41,
+    "defense": 70,
+    "sp_attack": 89,
+    "sp_defense": 104,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/157_炽焰狮.webp"
+  },
+  {
+    "id": 158,
+    "name": "炽心勇狮",
+    "types": [
+      "火",
+      "武"
+    ],
+    "hp": 137,
+    "attack": 51,
+    "defense": 88,
+    "sp_attack": 111,
+    "sp_defense": 130,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/158_炽心勇狮.webp"
+  },
+  {
+    "id": 159,
+    "name": "水滴蛇",
+    "types": [
+      "水",
+      "武"
+    ],
+    "hp": 63,
+    "attack": 66,
+    "defense": 62,
+    "sp_attack": 62,
+    "sp_defense": 62,
+    "speed": 63,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/159_水滴蛇.webp"
+  },
+  {
+    "id": 160,
+    "name": "水蛇锁",
+    "types": [
+      "水",
+      "武"
+    ],
+    "hp": 84,
+    "attack": 88,
+    "defense": 83,
+    "sp_attack": 83,
+    "sp_defense": 83,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/160_水蛇锁.webp"
+  },
+  {
+    "id": 161,
+    "name": "游蛇魔使",
+    "types": [
+      "水",
+      "武"
+    ],
+    "hp": 105,
+    "attack": 110,
+    "defense": 103,
+    "sp_attack": 104,
+    "sp_defense": 103,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/161_游蛇魔使.webp"
+  },
+  {
+    "id": 162,
+    "name": "公平鸽",
+    "types": [
+      "普通"
+    ],
+    "hp": 113,
+    "attack": 93,
+    "defense": 125,
+    "sp_attack": 93,
+    "sp_defense": 125,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/162_公平鸽.webp"
+  },
+  {
+    "id": 163,
+    "name": "小怂猫",
+    "types": [
+      "武"
+    ],
+    "hp": 74,
+    "attack": 106,
+    "defense": 89,
+    "sp_attack": 101,
+    "sp_defense": 76,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/163_小怂猫.webp"
+  },
+  {
+    "id": 163,
+    "name": "小怂猫（山间竹林的样子）",
+    "types": [
+      "武"
+    ],
+    "hp": 74,
+    "attack": 106,
+    "defense": 89,
+    "sp_attack": 101,
+    "sp_defense": 76,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/163_小怂猫（山间竹林的样子）.webp"
+  },
+  {
+    "id": 164,
+    "name": "怒目怂猫",
+    "types": [
+      "武"
+    ],
+    "hp": 92,
+    "attack": 132,
+    "defense": 111,
+    "sp_attack": 126,
+    "sp_defense": 95,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/164_怒目怂猫.webp"
+  },
+  {
+    "id": 164,
+    "name": "怒目怂猫（山间竹林的样子）",
+    "types": [
+      "武"
+    ],
+    "hp": 92,
+    "attack": 132,
+    "defense": 111,
+    "sp_attack": 126,
+    "sp_defense": 95,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/164_怒目怂猫（山间竹林的样子）.webp"
+  },
+  {
+    "id": 165,
+    "name": "小狮鹫（崖间地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 64,
+    "attack": 70,
+    "defense": 76,
+    "sp_attack": 41,
+    "sp_defense": 39,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/165_小狮鹫（崖间地的样子）.webp"
+  },
+  {
+    "id": 165,
+    "name": "小狮鹫（高山地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 65,
+    "attack": 66,
+    "defense": 74,
+    "sp_attack": 35,
+    "sp_defense": 42,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/165_小狮鹫（高山地的样子）.webp"
+  },
+  {
+    "id": 166,
+    "name": "神圣狮鹫（崖间地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 85,
+    "attack": 93,
+    "defense": 102,
+    "sp_attack": 55,
+    "sp_defense": 52,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/166_神圣狮鹫（崖间地的样子）.webp"
+  },
+  {
+    "id": 166,
+    "name": "神圣狮鹫（高山地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 87,
+    "attack": 88,
+    "defense": 98,
+    "sp_attack": 47,
+    "sp_defense": 56,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/166_神圣狮鹫（高山地的样子）.webp"
+  },
+  {
+    "id": 167,
+    "name": "皇家狮鹫（崖间地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 107,
+    "attack": 116,
+    "defense": 127,
+    "sp_attack": 69,
+    "sp_defense": 65,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/167_皇家狮鹫（崖间地的样子）.webp"
+  },
+  {
+    "id": 167,
+    "name": "皇家狮鹫（高山地的样子）",
+    "types": [
+      "翼"
+    ],
+    "hp": 109,
+    "attack": 110,
+    "defense": 123,
+    "sp_attack": 59,
+    "sp_defense": 70,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/167_皇家狮鹫（高山地的样子）.webp"
+  },
+  {
+    "id": 168,
+    "name": "圆眼蜘蛛",
+    "types": [
+      "虫"
+    ],
+    "hp": 55,
+    "attack": 37,
+    "defense": 55,
+    "sp_attack": 37,
+    "sp_defense": 55,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/168_圆眼蜘蛛.webp"
+  },
+  {
+    "id": 169,
+    "name": "尖角蜘蛛",
+    "types": [
+      "虫",
+      "毒"
+    ],
+    "hp": 74,
+    "attack": 49,
+    "defense": 73,
+    "sp_attack": 49,
+    "sp_defense": 73,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/169_尖角蜘蛛.webp"
+  },
+  {
+    "id": 170,
+    "name": "芋香巨角蛛",
+    "types": [
+      "虫",
+      "毒"
+    ],
+    "hp": 92,
+    "attack": 61,
+    "defense": 91,
+    "sp_attack": 61,
+    "sp_defense": 91,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/170_芋香巨角蛛.webp"
+  },
+  {
+    "id": 171,
+    "name": "波波螺",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 67,
+    "attack": 59,
+    "defense": 87,
+    "sp_attack": 59,
+    "sp_defense": 66,
+    "speed": 42,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/171_波波螺.webp"
+  },
+  {
+    "id": 171,
+    "name": "波波螺（被污染的样子）",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 64,
+    "attack": 57,
+    "defense": 64,
+    "sp_attack": 57,
+    "sp_defense": 86,
+    "speed": 42,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/171_波波螺（被污染的样子）.webp"
+  },
+  {
+    "id": 172,
+    "name": "消波螺",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 89,
+    "attack": 78,
+    "defense": 116,
+    "sp_attack": 78,
+    "sp_defense": 88,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/172_消波螺.webp"
+  },
+  {
+    "id": 172,
+    "name": "消波螺（被污染的样子）",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 85,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 76,
+    "sp_defense": 115,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/172_消波螺（被污染的样子）.webp"
+  },
+  {
+    "id": 173,
+    "name": "嗜波螺",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 112,
+    "attack": 98,
+    "defense": 146,
+    "sp_attack": 98,
+    "sp_defense": 110,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/173_嗜波螺.webp"
+  },
+  {
+    "id": 173,
+    "name": "嗜波螺（被污染的样子）",
+    "types": [
+      "地",
+      "水"
+    ],
+    "hp": 107,
+    "attack": 95,
+    "defense": 106,
+    "sp_attack": 95,
+    "sp_defense": 144,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/173_嗜波螺（被污染的样子）.webp"
+  },
+  {
+    "id": 174,
+    "name": "菇菇丁",
+    "types": [
+      "地",
+      "草"
+    ],
+    "hp": 89,
+    "attack": 66,
+    "defense": 75,
+    "sp_attack": 62,
+    "sp_defense": 62,
+    "speed": 42,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/174_菇菇丁.webp"
+  },
+  {
+    "id": 175,
+    "name": "多菇丁",
+    "types": [
+      "地",
+      "草"
+    ],
+    "hp": 119,
+    "attack": 88,
+    "defense": 100,
+    "sp_attack": 83,
+    "sp_defense": 82,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/175_多菇丁.webp"
+  },
+  {
+    "id": 176,
+    "name": "九幽菇",
+    "types": [
+      "地",
+      "草"
+    ],
+    "hp": 149,
+    "attack": 110,
+    "defense": 125,
+    "sp_attack": 103,
+    "sp_defense": 103,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/176_九幽菇.webp"
+  },
+  {
+    "id": 177,
+    "name": "斑斑",
+    "types": [
+      "翼"
+    ],
+    "hp": 71,
+    "attack": 90,
+    "defense": 71,
+    "sp_attack": 90,
+    "sp_defense": 80,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/177_斑斑.webp"
+  },
+  {
+    "id": 178,
+    "name": "斑枭",
+    "types": [
+      "翼"
+    ],
+    "hp": 89,
+    "attack": 112,
+    "defense": 89,
+    "sp_attack": 112,
+    "sp_defense": 100,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/178_斑枭.webp"
+  },
+  {
+    "id": 179,
+    "name": "草头鸭",
+    "types": [
+      "草"
+    ],
+    "hp": 92,
+    "attack": 79,
+    "defense": 66,
+    "sp_attack": 24,
+    "sp_defense": 50,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/179_草头鸭.webp"
+  },
+  {
+    "id": 180,
+    "name": "卷毛鸭",
+    "types": [
+      "草",
+      "武"
+    ],
+    "hp": 116,
+    "attack": 98,
+    "defense": 83,
+    "sp_attack": 29,
+    "sp_defense": 63,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/180_卷毛鸭.webp"
+  },
+  {
+    "id": 181,
+    "name": "海豹战士",
+    "types": [
+      "武",
+      "水"
+    ],
+    "hp": 72,
+    "attack": 91,
+    "defense": 89,
+    "sp_attack": 87,
+    "sp_defense": 62,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/181_海豹战士.webp"
+  },
+  {
+    "id": 182,
+    "name": "海豹船长",
+    "types": [
+      "武",
+      "水"
+    ],
+    "hp": 90,
+    "attack": 113,
+    "defense": 111,
+    "sp_attack": 109,
+    "sp_defense": 77,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/182_海豹船长.webp"
+  },
+  {
+    "id": 183,
+    "name": "号儿鱼",
+    "types": [
+      "水"
+    ],
+    "hp": 90,
+    "attack": 24,
+    "defense": 76,
+    "sp_attack": 76,
+    "sp_defense": 88,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/183_号儿鱼.webp"
+  },
+  {
+    "id": 184,
+    "name": "圆号鱼",
+    "types": [
+      "水"
+    ],
+    "hp": 113,
+    "attack": 31,
+    "defense": 95,
+    "sp_attack": 95,
+    "sp_defense": 110,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/184_圆号鱼.webp"
+  },
+  {
+    "id": 185,
+    "name": "甜田螺",
+    "types": [
+      "水",
+      "萌"
+    ],
+    "hp": 68,
+    "attack": 61,
+    "defense": 49,
+    "sp_attack": 64,
+    "sp_defense": 74,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/185_甜田螺.webp"
+  },
+  {
+    "id": 186,
+    "name": "壳乙螺",
+    "types": [
+      "水",
+      "萌"
+    ],
+    "hp": 91,
+    "attack": 81,
+    "defense": 66,
+    "sp_attack": 86,
+    "sp_defense": 99,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/186_壳乙螺.webp"
+  },
+  {
+    "id": 187,
+    "name": "卡洛儿",
+    "types": [
+      "水",
+      "萌"
+    ],
+    "hp": 114,
+    "attack": 102,
+    "defense": 82,
+    "sp_attack": 107,
+    "sp_defense": 124,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/187_卡洛儿.webp"
+  },
+  {
+    "id": 188,
+    "name": "棋棋（白子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 72,
+    "attack": 100,
+    "defense": 70,
+    "sp_attack": 36,
+    "sp_defense": 56,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/188_棋棋（白子）.webp"
+  },
+  {
+    "id": 188,
+    "name": "棋棋（黑子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 66,
+    "attack": 97,
+    "defense": 67,
+    "sp_attack": 35,
+    "sp_defense": 53,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/188_棋棋（黑子）.webp"
+  },
+  {
+    "id": 189,
+    "name": "棋骑士（白子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 90,
+    "attack": 126,
+    "defense": 88,
+    "sp_attack": 45,
+    "sp_defense": 69,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/189_棋骑士（白子）.webp"
+  },
+  {
+    "id": 189,
+    "name": "棋骑士（黑子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 83,
+    "attack": 121,
+    "defense": 84,
+    "sp_attack": 43,
+    "sp_defense": 66,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/189_棋骑士（黑子）.webp"
+  },
+  {
+    "id": 190,
+    "name": "棋齐垒（白子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 89,
+    "attack": 94,
+    "defense": 116,
+    "sp_attack": 38,
+    "sp_defense": 77,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/190_棋齐垒（白子）.webp"
+  },
+  {
+    "id": 190,
+    "name": "棋齐垒（黑子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 89,
+    "attack": 94,
+    "defense": 116,
+    "sp_attack": 38,
+    "sp_defense": 77,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/190_棋齐垒（黑子）.webp"
+  },
+  {
+    "id": 191,
+    "name": "棋祈督（白子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 126,
+    "attack": 87,
+    "defense": 90,
+    "sp_attack": 87,
+    "sp_defense": 72,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/191_棋祈督（白子）.webp"
+  },
+  {
+    "id": 191,
+    "name": "棋祈督（黑子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 126,
+    "attack": 87,
+    "defense": 90,
+    "sp_attack": 87,
+    "sp_defense": 72,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/191_棋祈督（黑子）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋契陛下（白棋奇垒）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 89,
+    "attack": 157,
+    "defense": 179,
+    "sp_attack": 80,
+    "sp_defense": 125,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋契陛下（白棋奇垒）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋契陛下（黑棋祈督）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 126,
+    "attack": 147,
+    "defense": 143,
+    "sp_attack": 147,
+    "sp_defense": 118,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋契陛下（黑棋祈督）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋契陛下（黑棋绮后）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 93,
+    "attack": 143,
+    "defense": 133,
+    "sp_attack": 143,
+    "sp_defense": 123,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋契陛下（黑棋绮后）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋契陛下（黑棋骑士）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 83,
+    "attack": 194,
+    "defense": 135,
+    "sp_attack": 88,
+    "sp_defense": 111,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋契陛下（黑棋骑士）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋契陛下（黑棋齐垒）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 89,
+    "attack": 157,
+    "defense": 179,
+    "sp_attack": 80,
+    "sp_defense": 125,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋契陛下（黑棋齐垒）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋绮后（白子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 93,
+    "attack": 84,
+    "defense": 82,
+    "sp_attack": 84,
+    "sp_defense": 75,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋绮后（白子）.webp"
+  },
+  {
+    "id": 192,
+    "name": "棋绮后（黑子）",
+    "types": [
+      "武",
+      "地"
+    ],
+    "hp": 93,
+    "attack": 84,
+    "defense": 82,
+    "sp_attack": 84,
+    "sp_defense": 75,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/192_棋绮后（黑子）.webp"
+  },
+  {
+    "id": 193,
+    "name": "奔波鼠",
+    "types": [
+      "地"
+    ],
+    "hp": 72,
+    "attack": 37,
+    "defense": 67,
+    "sp_attack": 93,
+    "sp_defense": 90,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/193_奔波鼠.webp"
+  },
+  {
+    "id": 194,
+    "name": "流浪鼠",
+    "types": [
+      "地"
+    ],
+    "hp": 90,
+    "attack": 46,
+    "defense": 84,
+    "sp_attack": 116,
+    "sp_defense": 112,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/194_流浪鼠.webp"
+  },
+  {
+    "id": 195,
+    "name": "呆小路",
+    "types": [
+      "草",
+      "萌"
+    ],
+    "hp": 52,
+    "attack": 60,
+    "defense": 68,
+    "sp_attack": 64,
+    "sp_defense": 79,
+    "speed": 57,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/195_呆小路.webp"
+  },
+  {
+    "id": 196,
+    "name": "舞动路路",
+    "types": [
+      "草",
+      "萌"
+    ],
+    "hp": 69,
+    "attack": 80,
+    "defense": 91,
+    "sp_attack": 86,
+    "sp_defense": 105,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/196_舞动路路.webp"
+  },
+  {
+    "id": 197,
+    "name": "白发路路",
+    "types": [
+      "草",
+      "萌"
+    ],
+    "hp": 86,
+    "attack": 100,
+    "defense": 113,
+    "sp_attack": 107,
+    "sp_defense": 132,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/197_白发路路.webp"
+  },
+  {
+    "id": 198,
+    "name": "逗逗",
+    "types": [
+      "萌"
+    ],
+    "hp": 48,
+    "attack": 70,
+    "defense": 68,
+    "sp_attack": 64,
+    "sp_defense": 68,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/198_逗逗.webp"
+  },
+  {
+    "id": 199,
+    "name": "气球猫",
+    "types": [
+      "萌"
+    ],
+    "hp": 64,
+    "attack": 93,
+    "defense": 90,
+    "sp_attack": 86,
+    "sp_defense": 90,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/199_气球猫.webp"
+  },
+  {
+    "id": 200,
+    "name": "奇梦咪",
+    "types": [
+      "萌"
+    ],
+    "hp": 81,
+    "attack": 128,
+    "defense": 123,
+    "sp_attack": 119,
+    "sp_defense": 123,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/200_奇梦咪.webp"
+  },
+  {
+    "id": 200,
+    "name": "梦想三三",
+    "types": [
+      "萌"
+    ],
+    "hp": 81,
+    "attack": 117,
+    "defense": 113,
+    "sp_attack": 107,
+    "sp_defense": 113,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/200_梦想三三.webp"
+  },
+  {
+    "id": 201,
+    "name": "花怨鳗",
+    "types": [
+      "地",
+      "草"
+    ],
+    "hp": 232,
+    "attack": 73,
+    "defense": 110,
+    "sp_attack": 73,
+    "sp_defense": 90,
+    "speed": 52,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/201_花怨鳗.webp"
+  },
+  {
+    "id": 202,
+    "name": "鳗尾兽",
+    "types": [
+      "地",
+      "草"
+    ],
+    "hp": 290,
+    "attack": 91,
+    "defense": 138,
+    "sp_attack": 91,
+    "sp_defense": 113,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/202_鳗尾兽.webp"
+  },
+  {
+    "id": 203,
+    "name": "伊雷龙",
+    "types": [
+      "龙"
+    ],
+    "hp": 90,
+    "attack": 73,
+    "defense": 55,
+    "sp_attack": 152,
+    "sp_defense": 79,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/203_伊雷龙.webp"
+  },
+  {
+    "id": 204,
+    "name": "伊兰亚龙",
+    "types": [
+      "龙"
+    ],
+    "hp": 112,
+    "attack": 91,
+    "defense": 69,
+    "sp_attack": 190,
+    "sp_defense": 99,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/204_伊兰亚龙.webp"
+  },
+  {
+    "id": 204,
+    "name": "伊兰龙",
+    "types": [
+      "龙"
+    ],
+    "hp": 112,
+    "attack": 91,
+    "defense": 69,
+    "sp_attack": 190,
+    "sp_defense": 99,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/204_伊兰龙.webp"
+  },
+  {
+    "id": 205,
+    "name": "拉特",
+    "types": [
+      "电"
+    ],
+    "hp": 67,
+    "attack": 80,
+    "defense": 62,
+    "sp_attack": 80,
+    "sp_defense": 78,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/205_拉特.webp"
+  },
+  {
+    "id": 206,
+    "name": "酷拉",
+    "types": [
+      "电"
+    ],
+    "hp": 83,
+    "attack": 100,
+    "defense": 78,
+    "sp_attack": 100,
+    "sp_defense": 97,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/206_酷拉.webp"
+  },
+  {
+    "id": 207,
+    "name": "闪电环",
+    "types": [
+      "电"
+    ],
+    "hp": 64,
+    "attack": 49,
+    "defense": 51,
+    "sp_attack": 49,
+    "sp_defense": 50,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/207_闪电环.webp"
+  },
+  {
+    "id": 208,
+    "name": "刺电环",
+    "types": [
+      "电"
+    ],
+    "hp": 85,
+    "attack": 65,
+    "defense": 68,
+    "sp_attack": 65,
+    "sp_defense": 67,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/208_刺电环.webp"
+  },
+  {
+    "id": 209,
+    "name": "荆棘电环",
+    "types": [
+      "电"
+    ],
+    "hp": 106,
+    "attack": 81,
+    "defense": 85,
+    "sp_attack": 81,
+    "sp_defense": 84,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/209_荆棘电环.webp"
+  },
+  {
+    "id": 210,
+    "name": "小箱怪",
+    "types": [
+      "机械",
+      "幻"
+    ],
+    "hp": 111,
+    "attack": 103,
+    "defense": 122,
+    "sp_attack": 103,
+    "sp_defense": 122,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/210_小箱怪.webp"
+  },
+  {
+    "id": 211,
+    "name": "迷迷箱怪",
+    "types": [
+      "机械",
+      "幻"
+    ],
+    "hp": 138,
+    "attack": 129,
+    "defense": 153,
+    "sp_attack": 129,
+    "sp_defense": 153,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/211_迷迷箱怪.webp"
+  },
+  {
+    "id": 212,
+    "name": "古钟蛇（本命年的样子）",
+    "types": [
+      "萌",
+      "毒"
+    ],
+    "hp": 80,
+    "attack": 69,
+    "defense": 64,
+    "sp_attack": 76,
+    "sp_defense": 91,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/212_古钟蛇（本命年的样子）.webp"
+  },
+  {
+    "id": 212,
+    "name": "古钟蛇（本来的样子）",
+    "types": [
+      "萌",
+      "毒"
+    ],
+    "hp": 85,
+    "attack": 69,
+    "defense": 64,
+    "sp_attack": 69,
+    "sp_defense": 91,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/212_古钟蛇（本来的样子）.webp"
+  },
+  {
+    "id": 213,
+    "name": "寒音蛇（本命年的样子）",
+    "types": [
+      "萌",
+      "毒"
+    ],
+    "hp": 100,
+    "attack": 87,
+    "defense": 80,
+    "sp_attack": 96,
+    "sp_defense": 114,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/213_寒音蛇（本命年的样子）.webp"
+  },
+  {
+    "id": 213,
+    "name": "寒音蛇（本来的样子）",
+    "types": [
+      "萌",
+      "毒"
+    ],
+    "hp": 106,
+    "attack": 87,
+    "defense": 80,
+    "sp_attack": 87,
+    "sp_defense": 114,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/213_寒音蛇（本来的样子）.webp"
+  },
+  {
+    "id": 214,
+    "name": "矮脚爬爬",
+    "types": [
+      "虫"
+    ],
+    "hp": 80,
+    "attack": 117,
+    "defense": 74,
+    "sp_attack": 110,
+    "sp_defense": 59,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/214_矮脚爬爬.webp"
+  },
+  {
+    "id": 215,
+    "name": "恶魔红钻",
+    "types": [
+      "虫",
+      "恶"
+    ],
+    "hp": 100,
+    "attack": 147,
+    "defense": 93,
+    "sp_attack": 137,
+    "sp_defense": 74,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/215_恶魔红钻.webp"
+  },
+  {
+    "id": 216,
+    "name": "火尾瓦特",
+    "types": [
+      "火"
+    ],
+    "hp": 63,
+    "attack": 70,
+    "defense": 81,
+    "sp_attack": 29,
+    "sp_defense": 56,
+    "speed": 39,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/216_火尾瓦特.webp"
+  },
+  {
+    "id": 217,
+    "name": "火尾战士",
+    "types": [
+      "火"
+    ],
+    "hp": 84,
+    "attack": 94,
+    "defense": 108,
+    "sp_attack": 39,
+    "sp_defense": 74,
+    "speed": 52,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/217_火尾战士.webp"
+  },
+  {
+    "id": 218,
+    "name": "烈火守护",
+    "types": [
+      "火"
+    ],
+    "hp": 105,
+    "attack": 117,
+    "defense": 135,
+    "sp_attack": 49,
+    "sp_defense": 93,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/218_烈火守护.webp"
+  },
+  {
+    "id": 219,
+    "name": "里拉鳐",
+    "types": [
+      "水"
+    ],
+    "hp": 118,
+    "attack": 82,
+    "defense": 103,
+    "sp_attack": 89,
+    "sp_defense": 147,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/219_里拉鳐.webp"
+  },
+  {
+    "id": 220,
+    "name": "海枝枝（杏黄百合）",
+    "types": [
+      "水",
+      "幽"
+    ],
+    "hp": 91,
+    "attack": 48,
+    "defense": 104,
+    "sp_attack": 125,
+    "sp_defense": 129,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/220_海枝枝（杏黄百合）.webp"
+  },
+  {
+    "id": 220,
+    "name": "海枝枝（洋红沙丁）",
+    "types": [
+      "水",
+      "幽"
+    ],
+    "hp": 97,
+    "attack": 62,
+    "defense": 84,
+    "sp_attack": 136,
+    "sp_defense": 121,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/220_海枝枝（洋红沙丁）.webp"
+  },
+  {
+    "id": 220,
+    "name": "海枝枝（碧蓝珊瑚）",
+    "types": [
+      "水",
+      "幽"
+    ],
+    "hp": 78,
+    "attack": 58,
+    "defense": 96,
+    "sp_attack": 148,
+    "sp_defense": 120,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/220_海枝枝（碧蓝珊瑚）.webp"
+  },
+  {
+    "id": 220,
+    "name": "海枝枝（翠绿纶布）",
+    "types": [
+      "水",
+      "幽"
+    ],
+    "hp": 90,
+    "attack": 53,
+    "defense": 92,
+    "sp_attack": 135,
+    "sp_defense": 113,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/220_海枝枝（翠绿纶布）.webp"
+  },
+  {
+    "id": 221,
+    "name": "多西",
+    "types": [
+      "机械",
+      "地"
+    ],
+    "hp": 64,
+    "attack": 73,
+    "defense": 82,
+    "sp_attack": 26,
+    "sp_defense": 70,
+    "speed": 30,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/221_多西.webp"
+  },
+  {
+    "id": 222,
+    "name": "库多西",
+    "types": [
+      "机械",
+      "地"
+    ],
+    "hp": 85,
+    "attack": 98,
+    "defense": 109,
+    "sp_attack": 34,
+    "sp_defense": 93,
+    "speed": 40,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/222_库多西.webp"
+  },
+  {
+    "id": 223,
+    "name": "波多西",
+    "types": [
+      "机械",
+      "地"
+    ],
+    "hp": 106,
+    "attack": 122,
+    "defense": 136,
+    "sp_attack": 43,
+    "sp_defense": 116,
+    "speed": 50,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/223_波多西.webp"
+  },
+  {
+    "id": 224,
+    "name": "小翼龙",
+    "types": [
+      "龙",
+      "翼"
+    ],
+    "hp": 66,
+    "attack": 91,
+    "defense": 73,
+    "sp_attack": 24,
+    "sp_defense": 63,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/224_小翼龙.webp"
+  },
+  {
+    "id": 225,
+    "name": "翼龙",
+    "types": [
+      "龙",
+      "翼"
+    ],
+    "hp": 83,
+    "attack": 114,
+    "defense": 91,
+    "sp_attack": 31,
+    "sp_defense": 79,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/225_翼龙.webp"
+  },
+  {
+    "id": 226,
+    "name": "电动长颈鹿",
+    "types": [
+      "电"
+    ],
+    "hp": 55,
+    "attack": 46,
+    "defense": 65,
+    "sp_attack": 12,
+    "sp_defense": 47,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/226_电动长颈鹿.webp"
+  },
+  {
+    "id": 227,
+    "name": "奔乐鹿",
+    "types": [
+      "电"
+    ],
+    "hp": 73,
+    "attack": 61,
+    "defense": 86,
+    "sp_attack": 16,
+    "sp_defense": 63,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/227_奔乐鹿.webp"
+  },
+  {
+    "id": 228,
+    "name": "波普鹿",
+    "types": [
+      "电"
+    ],
+    "hp": 92,
+    "attack": 79,
+    "defense": 108,
+    "sp_attack": 21,
+    "sp_defense": 79,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/228_波普鹿.webp"
+  },
+  {
+    "id": 228,
+    "name": "爵士鹿",
+    "types": [
+      "电"
+    ],
+    "hp": 92,
+    "attack": 77,
+    "defense": 108,
+    "sp_attack": 20,
+    "sp_defense": 79,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/228_爵士鹿.webp"
+  },
+  {
+    "id": 229,
+    "name": "缇塔",
+    "types": [
+      "机械"
+    ],
+    "hp": 73,
+    "attack": 99,
+    "defense": 98,
+    "sp_attack": 38,
+    "sp_defense": 74,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/229_缇塔.webp"
+  },
+  {
+    "id": 230,
+    "name": "声波缇塔",
+    "types": [
+      "机械"
+    ],
+    "hp": 92,
+    "attack": 124,
+    "defense": 122,
+    "sp_attack": 48,
+    "sp_defense": 92,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/230_声波缇塔.webp"
+  },
+  {
+    "id": 231,
+    "name": "小鹬",
+    "types": [
+      "翼"
+    ],
+    "hp": 58,
+    "attack": 59,
+    "defense": 67,
+    "sp_attack": 59,
+    "sp_defense": 52,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/231_小鹬.webp"
+  },
+  {
+    "id": 232,
+    "name": "鄙目鹬",
+    "types": [
+      "翼"
+    ],
+    "hp": 77,
+    "attack": 79,
+    "defense": 90,
+    "sp_attack": 79,
+    "sp_defense": 70,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/232_鄙目鹬.webp"
+  },
+  {
+    "id": 233,
+    "name": "高脚鹬",
+    "types": [
+      "翼"
+    ],
+    "hp": 96,
+    "attack": 98,
+    "defense": 112,
+    "sp_attack": 98,
+    "sp_defense": 87,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/233_高脚鹬.webp"
+  },
+  {
+    "id": 234,
+    "name": "脆筒甜甜",
+    "types": [
+      "冰"
+    ],
+    "hp": 72,
+    "attack": 67,
+    "defense": 42,
+    "sp_attack": 72,
+    "sp_defense": 55,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/234_脆筒甜甜.webp"
+  },
+  {
+    "id": 235,
+    "name": "香草甜甜",
+    "types": [
+      "冰"
+    ],
+    "hp": 96,
+    "attack": 90,
+    "defense": 56,
+    "sp_attack": 95,
+    "sp_defense": 74,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/235_香草甜甜.webp"
+  },
+  {
+    "id": 235,
+    "name": "香草甜甜（蓝莓饰品）",
+    "types": [
+      "冰"
+    ],
+    "hp": 91,
+    "attack": 94,
+    "defense": 63,
+    "sp_attack": 88,
+    "sp_defense": 74,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/235_香草甜甜（蓝莓饰品）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜",
+    "types": [
+      "冰"
+    ],
+    "hp": 119,
+    "attack": 112,
+    "defense": 70,
+    "sp_attack": 119,
+    "sp_defense": 92,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（杨桃巧克力口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 110,
+    "attack": 116,
+    "defense": 73,
+    "sp_attack": 120,
+    "sp_defense": 96,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（杨桃巧克力口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（杨桃抹茶口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 110,
+    "attack": 107,
+    "defense": 82,
+    "sp_attack": 110,
+    "sp_defense": 96,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（杨桃抹茶口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（杨桃草莓口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 108,
+    "attack": 110,
+    "defense": 84,
+    "sp_attack": 110,
+    "sp_defense": 99,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（杨桃草莓口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（樱桃抹茶口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 113,
+    "attack": 112,
+    "defense": 79,
+    "sp_attack": 110,
+    "sp_defense": 92,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（樱桃抹茶口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（樱桃草莓口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 107,
+    "attack": 120,
+    "defense": 81,
+    "sp_attack": 110,
+    "sp_defense": 96,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（樱桃草莓口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（蓝莓巧克力口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 114,
+    "attack": 117,
+    "defense": 79,
+    "sp_attack": 110,
+    "sp_defense": 92,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（蓝莓巧克力口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（蓝莓抹茶口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 121,
+    "attack": 100,
+    "defense": 86,
+    "sp_attack": 101,
+    "sp_defense": 92,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（蓝莓抹茶口味）.webp"
+  },
+  {
+    "id": 236,
+    "name": "圣代甜甜（蓝莓草莓口味）",
+    "types": [
+      "冰"
+    ],
+    "hp": 113,
+    "attack": 109,
+    "defense": 90,
+    "sp_attack": 100,
+    "sp_defense": 96,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/236_圣代甜甜（蓝莓草莓口味）.webp"
+  },
+  {
+    "id": 237,
+    "name": "刺轮砣（上弦的样子）",
+    "types": [
+      "毒",
+      "萌"
+    ],
+    "hp": 100,
+    "attack": 80,
+    "defense": 80,
+    "sp_attack": 78,
+    "sp_defense": 65,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/237_刺轮砣（上弦的样子）.webp"
+  },
+  {
+    "id": 237,
+    "name": "刺轮砣（下弦的样子）",
+    "types": [
+      "毒",
+      "萌"
+    ],
+    "hp": 100,
+    "attack": 78,
+    "defense": 65,
+    "sp_attack": 80,
+    "sp_defense": 80,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/237_刺轮砣（下弦的样子）.webp"
+  },
+  {
+    "id": 238,
+    "name": "月亮砣（上弦的样子）",
+    "types": [
+      "毒",
+      "萌"
+    ],
+    "hp": 125,
+    "attack": 100,
+    "defense": 100,
+    "sp_attack": 98,
+    "sp_defense": 81,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/238_月亮砣（上弦的样子）.webp"
+  },
+  {
+    "id": 238,
+    "name": "月亮砣（下弦的样子）",
+    "types": [
+      "毒",
+      "萌"
+    ],
+    "hp": 125,
+    "attack": 98,
+    "defense": 81,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/238_月亮砣（下弦的样子）.webp"
+  },
+  {
+    "id": 239,
+    "name": "豆丁鱼",
+    "types": [
+      "水",
+      "龙"
+    ],
+    "hp": 53,
+    "attack": 62,
+    "defense": 60,
+    "sp_attack": 65,
+    "sp_defense": 62,
+    "speed": 81,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/239_豆丁鱼.webp"
+  },
+  {
+    "id": 240,
+    "name": "快鳍鱼",
+    "types": [
+      "水",
+      "龙"
+    ],
+    "hp": 71,
+    "attack": 82,
+    "defense": 80,
+    "sp_attack": 87,
+    "sp_defense": 83,
+    "speed": 108,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/240_快鳍鱼.webp"
+  },
+  {
+    "id": 241,
+    "name": "龙鱼",
+    "types": [
+      "水",
+      "龙"
+    ],
+    "hp": 89,
+    "attack": 103,
+    "defense": 100,
+    "sp_attack": 109,
+    "sp_defense": 104,
+    "speed": 135,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/241_龙鱼.webp"
+  },
+  {
+    "id": 242,
+    "name": "胆小鳗鱼",
+    "types": [
+      "电",
+      "水"
+    ],
+    "hp": 68,
+    "attack": 92,
+    "defense": 83,
+    "sp_attack": 92,
+    "sp_defense": 90,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/242_胆小鳗鱼.webp"
+  },
+  {
+    "id": 243,
+    "name": "闪电鳗鱼",
+    "types": [
+      "电",
+      "水"
+    ],
+    "hp": 85,
+    "attack": 115,
+    "defense": 104,
+    "sp_attack": 115,
+    "sp_defense": 112,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/243_闪电鳗鱼.webp"
+  },
+  {
+    "id": 244,
+    "name": "翡翠水母",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 108,
+    "attack": 30,
+    "defense": 75,
+    "sp_attack": 68,
+    "sp_defense": 109,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/244_翡翠水母.webp"
+  },
+  {
+    "id": 245,
+    "name": "琉璃水母",
+    "types": [
+      "水",
+      "毒"
+    ],
+    "hp": 134,
+    "attack": 37,
+    "defense": 93,
+    "sp_attack": 85,
+    "sp_defense": 136,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/245_琉璃水母.webp"
+  },
+  {
+    "id": 246,
+    "name": "裘洛",
+    "types": [
+      "毒"
+    ],
+    "hp": 44,
+    "attack": 56,
+    "defense": 39,
+    "sp_attack": 50,
+    "sp_defense": 48,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/246_裘洛.webp"
+  },
+  {
+    "id": 247,
+    "name": "裘力",
+    "types": [
+      "毒"
+    ],
+    "hp": 59,
+    "attack": 74,
+    "defense": 52,
+    "sp_attack": 67,
+    "sp_defense": 64,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/247_裘力.webp"
+  },
+  {
+    "id": 248,
+    "name": "裘卡",
+    "types": [
+      "毒"
+    ],
+    "hp": 73,
+    "attack": 93,
+    "defense": 65,
+    "sp_attack": 83,
+    "sp_defense": 81,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/248_裘卡.webp"
+  },
+  {
+    "id": 249,
+    "name": "可爱猿",
+    "types": [
+      "火"
+    ],
+    "hp": 100,
+    "attack": 97,
+    "defense": 86,
+    "sp_attack": 43,
+    "sp_defense": 67,
+    "speed": 36,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/249_可爱猿.webp"
+  },
+  {
+    "id": 250,
+    "name": "炽热猿",
+    "types": [
+      "火"
+    ],
+    "hp": 133,
+    "attack": 130,
+    "defense": 115,
+    "sp_attack": 57,
+    "sp_defense": 89,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/250_炽热猿.webp"
+  },
+  {
+    "id": 251,
+    "name": "火焰猿",
+    "types": [
+      "火"
+    ],
+    "hp": 167,
+    "attack": 162,
+    "defense": 143,
+    "sp_attack": 72,
+    "sp_defense": 111,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/251_火焰猿.webp"
+  },
+  {
+    "id": 252,
+    "name": "布鲁斯",
+    "types": [
+      "冰"
+    ],
+    "hp": 44,
+    "attack": 60,
+    "defense": 68,
+    "sp_attack": 16,
+    "sp_defense": 53,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/252_布鲁斯.webp"
+  },
+  {
+    "id": 253,
+    "name": "雪顶布鲁斯",
+    "types": [
+      "冰"
+    ],
+    "hp": 58,
+    "attack": 81,
+    "defense": 91,
+    "sp_attack": 22,
+    "sp_defense": 70,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/253_雪顶布鲁斯.webp"
+  },
+  {
+    "id": 254,
+    "name": "冰钻布鲁斯",
+    "types": [
+      "冰"
+    ],
+    "hp": 73,
+    "attack": 101,
+    "defense": 114,
+    "sp_attack": 27,
+    "sp_defense": 88,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/254_冰钻布鲁斯.webp"
+  },
+  {
+    "id": 255,
+    "name": "治愈兔",
+    "types": [
+      "火",
+      "萌"
+    ],
+    "hp": 67,
+    "attack": 28,
+    "defense": 60,
+    "sp_attack": 73,
+    "sp_defense": 76,
+    "speed": 54,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/255_治愈兔.webp"
+  },
+  {
+    "id": 256,
+    "name": "红丝绒",
+    "types": [
+      "火",
+      "萌"
+    ],
+    "hp": 90,
+    "attack": 38,
+    "defense": 80,
+    "sp_attack": 98,
+    "sp_defense": 101,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/256_红丝绒.webp"
+  },
+  {
+    "id": 257,
+    "name": "红绒十字",
+    "types": [
+      "火",
+      "萌"
+    ],
+    "hp": 112,
+    "attack": 47,
+    "defense": 100,
+    "sp_attack": 122,
+    "sp_defense": 127,
+    "speed": 90,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/257_红绒十字.webp"
+  },
+  {
+    "id": 258,
+    "name": "乌达（极夜的样子）",
+    "types": [
+      "恶",
+      "冰"
+    ],
+    "hp": 96,
+    "attack": 95,
+    "defense": 64,
+    "sp_attack": 55,
+    "sp_defense": 34,
+    "speed": 30,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/258_乌达（极夜的样子）.webp"
+  },
+  {
+    "id": 258,
+    "name": "乌达（极昼的样子）",
+    "types": [
+      "恶",
+      "火"
+    ],
+    "hp": 80,
+    "attack": 95,
+    "defense": 70,
+    "sp_attack": 49,
+    "sp_defense": 42,
+    "speed": 33,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/258_乌达（极昼的样子）.webp"
+  },
+  {
+    "id": 259,
+    "name": "迷你乌（极夜的样子）",
+    "types": [
+      "恶",
+      "冰"
+    ],
+    "hp": 128,
+    "attack": 126,
+    "defense": 85,
+    "sp_attack": 73,
+    "sp_defense": 46,
+    "speed": 40,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/259_迷你乌（极夜的样子）.webp"
+  },
+  {
+    "id": 259,
+    "name": "迷你乌（极昼的样子）",
+    "types": [
+      "恶",
+      "火"
+    ],
+    "hp": 107,
+    "attack": 126,
+    "defense": 93,
+    "sp_attack": 66,
+    "sp_defense": 56,
+    "speed": 44,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/259_迷你乌（极昼的样子）.webp"
+  },
+  {
+    "id": 260,
+    "name": "乌拉塔（极夜的样子）",
+    "types": [
+      "恶",
+      "冰"
+    ],
+    "hp": 160,
+    "attack": 158,
+    "defense": 106,
+    "sp_attack": 91,
+    "sp_defense": 57,
+    "speed": 50,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/260_乌拉塔（极夜的样子）.webp"
+  },
+  {
+    "id": 260,
+    "name": "乌拉塔（极昼的样子）",
+    "types": [
+      "恶",
+      "火"
+    ],
+    "hp": 134,
+    "attack": 158,
+    "defense": 116,
+    "sp_attack": 82,
+    "sp_defense": 70,
+    "speed": 55,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/260_乌拉塔（极昼的样子）.webp"
+  },
+  {
+    "id": 261,
+    "name": "螺旋帕帕",
+    "types": [
+      "机械",
+      "翼"
+    ],
+    "hp": 88,
+    "attack": 55,
+    "defense": 79,
+    "sp_attack": 8,
+    "sp_defense": 67,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/261_螺旋帕帕.webp"
+  },
+  {
+    "id": 262,
+    "name": "帕帕斯卡",
+    "types": [
+      "机械",
+      "翼"
+    ],
+    "hp": 110,
+    "attack": 68,
+    "defense": 99,
+    "sp_attack": 10,
+    "sp_defense": 84,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/262_帕帕斯卡.webp"
+  },
+  {
+    "id": 263,
+    "name": "机械方方",
+    "types": [
+      "机械"
+    ],
+    "hp": 62,
+    "attack": 81,
+    "defense": 76,
+    "sp_attack": 32,
+    "sp_defense": 60,
+    "speed": 51,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/263_机械方方.webp"
+  },
+  {
+    "id": 264,
+    "name": "多彩方方",
+    "types": [
+      "机械"
+    ],
+    "hp": 82,
+    "attack": 108,
+    "defense": 101,
+    "sp_attack": 43,
+    "sp_defense": 80,
+    "speed": 68,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/264_多彩方方.webp"
+  },
+  {
+    "id": 265,
+    "name": "立方人",
+    "types": [
+      "机械"
+    ],
+    "hp": 103,
+    "attack": 135,
+    "defense": 127,
+    "sp_attack": 54,
+    "sp_defense": 101,
+    "speed": 85,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/265_立方人.webp"
+  },
+  {
+    "id": 266,
+    "name": "可立鸡",
+    "types": [
+      "火"
+    ],
+    "hp": 65,
+    "attack": 79,
+    "defense": 55,
+    "sp_attack": 79,
+    "sp_defense": 52,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/266_可立鸡.webp"
+  },
+  {
+    "id": 267,
+    "name": "晕晕鸡",
+    "types": [
+      "火"
+    ],
+    "hp": 89,
+    "attack": 96,
+    "defense": 82,
+    "sp_attack": 96,
+    "sp_defense": 70,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/267_晕晕鸡.webp"
+  },
+  {
+    "id": 268,
+    "name": "绅士鸡",
+    "types": [
+      "火",
+      "武"
+    ],
+    "hp": 112,
+    "attack": 120,
+    "defense": 102,
+    "sp_attack": 120,
+    "sp_defense": 87,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/268_绅士鸡.webp"
+  },
+  {
+    "id": 269,
+    "name": "武者鸡",
+    "types": [
+      "火",
+      "武"
+    ],
+    "hp": 116,
+    "attack": 137,
+    "defense": 111,
+    "sp_attack": 66,
+    "sp_defense": 70,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/269_武者鸡.webp"
+  },
+  {
+    "id": 270,
+    "name": "优优",
+    "types": [
+      "地",
+      "光"
+    ],
+    "hp": 81,
+    "attack": 35,
+    "defense": 84,
+    "sp_attack": 89,
+    "sp_defense": 104,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/270_优优.webp"
+  },
+  {
+    "id": 271,
+    "name": "绒光优优",
+    "types": [
+      "地",
+      "光"
+    ],
+    "hp": 101,
+    "attack": 43,
+    "defense": 105,
+    "sp_attack": 111,
+    "sp_defense": 130,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/271_绒光优优.webp"
+  },
+  {
+    "id": 272,
+    "name": "噼啪鸟",
+    "types": [
+      "电",
+      "翼"
+    ],
+    "hp": 78,
+    "attack": 116,
+    "defense": 85,
+    "sp_attack": 109,
+    "sp_defense": 85,
+    "speed": 145,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/272_噼啪鸟.webp"
+  },
+  {
+    "id": 273,
+    "name": "深蓝鲸",
+    "types": [
+      "水"
+    ],
+    "hp": 129,
+    "attack": 40,
+    "defense": 119,
+    "sp_attack": 115,
+    "sp_defense": 135,
+    "speed": 50,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/273_深蓝鲸.webp"
+  },
+  {
+    "id": 274,
+    "name": "格兰种子",
+    "types": [
+      "草"
+    ],
+    "hp": 65,
+    "attack": 31,
+    "defense": 48,
+    "sp_attack": 74,
+    "sp_defense": 67,
+    "speed": 36,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/274_格兰种子.webp"
+  },
+  {
+    "id": 275,
+    "name": "格兰花",
+    "types": [
+      "草"
+    ],
+    "hp": 86,
+    "attack": 42,
+    "defense": 64,
+    "sp_attack": 99,
+    "sp_defense": 90,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/275_格兰花.webp"
+  },
+  {
+    "id": 276,
+    "name": "格兰球",
+    "types": [
+      "草"
+    ],
+    "hp": 108,
+    "attack": 52,
+    "defense": 80,
+    "sp_attack": 124,
+    "sp_defense": 112,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/276_格兰球.webp"
+  },
+  {
+    "id": 277,
+    "name": "地鼠（储水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 67,
+    "attack": 71,
+    "defense": 51,
+    "sp_attack": 14,
+    "sp_defense": 79,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/277_地鼠（储水期的样子）.webp"
+  },
+  {
+    "id": 277,
+    "name": "地鼠（枯水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 66,
+    "attack": 71,
+    "defense": 72,
+    "sp_attack": 31,
+    "sp_defense": 51,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/277_地鼠（枯水期的样子）.webp"
+  },
+  {
+    "id": 278,
+    "name": "遁鼠（储水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 89,
+    "attack": 94,
+    "defense": 68,
+    "sp_attack": 18,
+    "sp_defense": 105,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/278_遁鼠（储水期的样子）.webp"
+  },
+  {
+    "id": 278,
+    "name": "遁鼠（枯水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 88,
+    "attack": 95,
+    "defense": 97,
+    "sp_attack": 41,
+    "sp_defense": 68,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/278_遁鼠（枯水期的样子）.webp"
+  },
+  {
+    "id": 279,
+    "name": "遁地鼠（储水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 112,
+    "attack": 118,
+    "defense": 85,
+    "sp_attack": 23,
+    "sp_defense": 131,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/279_遁地鼠（储水期的样子）.webp"
+  },
+  {
+    "id": 279,
+    "name": "遁地鼠（枯水期的样子）",
+    "types": [
+      "地"
+    ],
+    "hp": 110,
+    "attack": 119,
+    "defense": 121,
+    "sp_attack": 51,
+    "sp_defense": 85,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/279_遁地鼠（枯水期的样子）.webp"
+  },
+  {
+    "id": 280,
+    "name": "墨鱿士",
+    "types": [
+      "幽"
+    ],
+    "hp": 103,
+    "attack": 84,
+    "defense": 105,
+    "sp_attack": 34,
+    "sp_defense": 79,
+    "speed": 56,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/280_墨鱿士.webp"
+  },
+  {
+    "id": 281,
+    "name": "混乱鱿彩",
+    "types": [
+      "幽",
+      "恶"
+    ],
+    "hp": 129,
+    "attack": 105,
+    "defense": 131,
+    "sp_attack": 42,
+    "sp_defense": 99,
+    "speed": 70,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/281_混乱鱿彩.webp"
+  },
+  {
+    "id": 282,
+    "name": "秩序鱿墨",
+    "types": [
+      "幽",
+      "萌"
+    ],
+    "hp": 78,
+    "attack": 120,
+    "defense": 124,
+    "sp_attack": 39,
+    "sp_defense": 113,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/282_秩序鱿墨.webp"
+  },
+  {
+    "id": 283,
+    "name": "小甲虫",
+    "types": [
+      "虫"
+    ],
+    "hp": 98,
+    "attack": 71,
+    "defense": 97,
+    "sp_attack": 31,
+    "sp_defense": 61,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/283_小甲虫.webp"
+  },
+  {
+    "id": 284,
+    "name": "铠甲虫",
+    "types": [
+      "虫"
+    ],
+    "hp": 122,
+    "attack": 88,
+    "defense": 121,
+    "sp_attack": 39,
+    "sp_defense": 77,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/284_铠甲虫.webp"
+  },
+  {
+    "id": 285,
+    "name": "圣剑侍从",
+    "types": [
+      "机械"
+    ],
+    "hp": 139,
+    "attack": 116,
+    "defense": 139,
+    "sp_attack": 111,
+    "sp_defense": 139,
+    "speed": 52,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/285_圣剑侍从.webp"
+  },
+  {
+    "id": 286,
+    "name": "圣剑-X",
+    "types": [
+      "机械"
+    ],
+    "hp": 174,
+    "attack": 144,
+    "defense": 173,
+    "sp_attack": 139,
+    "sp_defense": 173,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/286_圣剑-X.webp"
+  },
+  {
+    "id": 286,
+    "name": "圣剑骑士",
+    "types": [
+      "机械"
+    ],
+    "hp": 187,
+    "attack": 154,
+    "defense": 183,
+    "sp_attack": 148,
+    "sp_defense": 183,
+    "speed": 65,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/286_圣剑骑士.webp"
+  },
+  {
+    "id": 287,
+    "name": "吸泥鸥",
+    "types": [
+      "地",
+      "翼"
+    ],
+    "hp": 99,
+    "attack": 89,
+    "defense": 87,
+    "sp_attack": 33,
+    "sp_defense": 71,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/287_吸泥鸥.webp"
+  },
+  {
+    "id": 288,
+    "name": "泥吼牙",
+    "types": [
+      "地",
+      "翼"
+    ],
+    "hp": 124,
+    "attack": 112,
+    "defense": 109,
+    "sp_attack": 41,
+    "sp_defense": 88,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/288_泥吼牙.webp"
+  },
+  {
+    "id": 289,
+    "name": "大头骨龙",
+    "types": [
+      "龙",
+      "幽"
+    ],
+    "hp": 96,
+    "attack": 109,
+    "defense": 84,
+    "sp_attack": 40,
+    "sp_defense": 65,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/289_大头骨龙.webp"
+  },
+  {
+    "id": 290,
+    "name": "寂灭骨龙",
+    "types": [
+      "龙",
+      "幽"
+    ],
+    "hp": 120,
+    "attack": 137,
+    "defense": 104,
+    "sp_attack": 50,
+    "sp_defense": 81,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/290_寂灭骨龙.webp"
+  },
+  {
+    "id": 291,
+    "name": "厉毒小萝",
+    "types": [
+      "毒",
+      "恶"
+    ],
+    "hp": 67,
+    "attack": 64,
+    "defense": 81,
+    "sp_attack": 17,
+    "sp_defense": 59,
+    "speed": 108,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/291_厉毒小萝.webp"
+  },
+  {
+    "id": 292,
+    "name": "厉毒修萝",
+    "types": [
+      "毒",
+      "恶"
+    ],
+    "hp": 84,
+    "attack": 80,
+    "defense": 101,
+    "sp_attack": 21,
+    "sp_defense": 74,
+    "speed": 135,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/292_厉毒修萝.webp"
+  },
+  {
+    "id": 293,
+    "name": "小帕尔",
+    "types": [
+      "恶"
+    ],
+    "hp": 78,
+    "attack": 76,
+    "defense": 79,
+    "sp_attack": 34,
+    "sp_defense": 52,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/293_小帕尔.webp"
+  },
+  {
+    "id": 294,
+    "name": "帕尔萨斯",
+    "types": [
+      "恶"
+    ],
+    "hp": 104,
+    "attack": 102,
+    "defense": 105,
+    "sp_attack": 46,
+    "sp_defense": 70,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/294_帕尔萨斯.webp"
+  },
+  {
+    "id": 295,
+    "name": "龙息帕尔",
+    "types": [
+      "恶"
+    ],
+    "hp": 130,
+    "attack": 127,
+    "defense": 131,
+    "sp_attack": 57,
+    "sp_defense": 87,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/295_龙息帕尔.webp"
+  },
+  {
+    "id": 296,
+    "name": "毛头小蛛",
+    "types": [
+      "虫",
+      "地"
+    ],
+    "hp": 85,
+    "attack": 80,
+    "defense": 93,
+    "sp_attack": 27,
+    "sp_defense": 79,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/296_毛头小蛛.webp"
+  },
+  {
+    "id": 297,
+    "name": "捕尘长绒",
+    "types": [
+      "虫",
+      "地"
+    ],
+    "hp": 106,
+    "attack": 100,
+    "defense": 116,
+    "sp_attack": 34,
+    "sp_defense": 99,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/297_捕尘长绒.webp"
+  },
+  {
+    "id": 298,
+    "name": "食尘短绒",
+    "types": [
+      "虫",
+      "地"
+    ],
+    "hp": 109,
+    "attack": 105,
+    "defense": 113,
+    "sp_attack": 37,
+    "sp_defense": 97,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/298_食尘短绒.webp"
+  },
+  {
+    "id": 299,
+    "name": "画精灵",
+    "types": [
+      "普通"
+    ],
+    "hp": 61,
+    "attack": 32,
+    "defense": 56,
+    "sp_attack": 78,
+    "sp_defense": 72,
+    "speed": 72,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/299_画精灵.webp"
+  },
+  {
+    "id": 300,
+    "name": "画像守护",
+    "types": [
+      "普通"
+    ],
+    "hp": 81,
+    "attack": 42,
+    "defense": 75,
+    "sp_attack": 104,
+    "sp_defense": 96,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/300_画像守护.webp"
+  },
+  {
+    "id": 301,
+    "name": "画间法师手",
+    "types": [
+      "普通",
+      "幻"
+    ],
+    "hp": 101,
+    "attack": 53,
+    "defense": 94,
+    "sp_attack": 131,
+    "sp_defense": 120,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/301_画间法师手.webp"
+  },
+  {
+    "id": 302,
+    "name": "画间沉铁兽",
+    "types": [
+      "普通",
+      "武"
+    ],
+    "hp": 100,
+    "attack": 160,
+    "defense": 100,
+    "sp_attack": 67,
+    "sp_defense": 76,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/302_画间沉铁兽.webp"
+  },
+  {
+    "id": 303,
+    "name": "书魔虫",
+    "types": [
+      "普通"
+    ],
+    "hp": 67,
+    "attack": 75,
+    "defense": 48,
+    "sp_attack": 75,
+    "sp_defense": 73,
+    "speed": 57,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/303_书魔虫.webp"
+  },
+  {
+    "id": 304,
+    "name": "书卷守护",
+    "types": [
+      "普通"
+    ],
+    "hp": 89,
+    "attack": 100,
+    "defense": 64,
+    "sp_attack": 100,
+    "sp_defense": 98,
+    "speed": 76,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/304_书卷守护.webp"
+  },
+  {
+    "id": 305,
+    "name": "古卷执政官",
+    "types": [
+      "普通",
+      "幻"
+    ],
+    "hp": 111,
+    "attack": 125,
+    "defense": 80,
+    "sp_attack": 125,
+    "sp_defense": 122,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/305_古卷执政官.webp"
+  },
+  {
+    "id": 306,
+    "name": "古卷匣魔像",
+    "types": [
+      "普通",
+      "武"
+    ],
+    "hp": 114,
+    "attack": 109,
+    "defense": 134,
+    "sp_attack": 109,
+    "sp_defense": 89,
+    "speed": 95,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/306_古卷匣魔像.webp"
+  },
+  {
+    "id": 307,
+    "name": "绒绒",
+    "types": [
+      "光",
+      "虫"
+    ],
+    "hp": 58,
+    "attack": 42,
+    "defense": 49,
+    "sp_attack": 44,
+    "sp_defense": 80,
+    "speed": 69,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/307_绒绒.webp"
+  },
+  {
+    "id": 308,
+    "name": "小绒茧",
+    "types": [
+      "光",
+      "虫"
+    ],
+    "hp": 77,
+    "attack": 56,
+    "defense": 65,
+    "sp_attack": 58,
+    "sp_defense": 106,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/308_小绒茧.webp"
+  },
+  {
+    "id": 309,
+    "name": "绒仙子",
+    "types": [
+      "光",
+      "虫"
+    ],
+    "hp": 96,
+    "attack": 71,
+    "defense": 81,
+    "sp_attack": 73,
+    "sp_defense": 133,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/309_绒仙子.webp"
+  },
+  {
+    "id": 310,
+    "name": "犀角鸟",
+    "types": [
+      "光"
+    ],
+    "hp": 63,
+    "attack": 88,
+    "defense": 67,
+    "sp_attack": 40,
+    "sp_defense": 44,
+    "speed": 66,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/310_犀角鸟.webp"
+  },
+  {
+    "id": 311,
+    "name": "光纤兽",
+    "types": [
+      "光"
+    ],
+    "hp": 83,
+    "attack": 117,
+    "defense": 90,
+    "sp_attack": 54,
+    "sp_defense": 58,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/311_光纤兽.webp"
+  },
+  {
+    "id": 312,
+    "name": "疾光千兽",
+    "types": [
+      "光"
+    ],
+    "hp": 104,
+    "attack": 146,
+    "defense": 112,
+    "sp_attack": 67,
+    "sp_defense": 73,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/312_疾光千兽.webp"
+  },
+  {
+    "id": 313,
+    "name": "果冻",
+    "types": [
+      "水"
+    ],
+    "hp": 81,
+    "attack": 26,
+    "defense": 75,
+    "sp_attack": 81,
+    "sp_defense": 78,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/313_果冻.webp"
+  },
+  {
+    "id": 314,
+    "name": "抹茶布丁",
+    "types": [
+      "水",
+      "草"
+    ],
+    "hp": 101,
+    "attack": 32,
+    "defense": 94,
+    "sp_attack": 101,
+    "sp_defense": 98,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/314_抹茶布丁.webp"
+  },
+  {
+    "id": 315,
+    "name": "椰浆布丁",
+    "types": [
+      "水",
+      "冰"
+    ],
+    "hp": 133,
+    "attack": 34,
+    "defense": 81,
+    "sp_attack": 89,
+    "sp_defense": 105,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/315_椰浆布丁.webp"
+  },
+  {
+    "id": 316,
+    "name": "熔岩布丁",
+    "types": [
+      "水",
+      "火"
+    ],
+    "hp": 128,
+    "attack": 87,
+    "defense": 112,
+    "sp_attack": 33,
+    "sp_defense": 84,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/316_熔岩布丁.webp"
+  },
+  {
+    "id": 317,
+    "name": "星尘虫",
+    "types": [
+      "虫"
+    ],
+    "hp": 49,
+    "attack": 47,
+    "defense": 46,
+    "sp_attack": 47,
+    "sp_defense": 58,
+    "speed": 60,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/317_星尘虫.webp"
+  },
+  {
+    "id": 318,
+    "name": "落星虫",
+    "types": [
+      "虫"
+    ],
+    "hp": 65,
+    "attack": 62,
+    "defense": 61,
+    "sp_attack": 62,
+    "sp_defense": 77,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/318_落星虫.webp"
+  },
+  {
+    "id": 319,
+    "name": "陨星虫",
+    "types": [
+      "虫"
+    ],
+    "hp": 81,
+    "attack": 78,
+    "defense": 76,
+    "sp_attack": 78,
+    "sp_defense": 96,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/319_陨星虫.webp"
+  },
+  {
+    "id": 320,
+    "name": "双灯鱼",
+    "types": [
+      "水",
+      "电"
+    ],
+    "hp": 102,
+    "attack": 55,
+    "defense": 57,
+    "sp_attack": 111,
+    "sp_defense": 93,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/320_双灯鱼.webp"
+  },
+  {
+    "id": 321,
+    "name": "利灯鱼",
+    "types": [
+      "水",
+      "电"
+    ],
+    "hp": 128,
+    "attack": 68,
+    "defense": 71,
+    "sp_attack": 138,
+    "sp_defense": 116,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/321_利灯鱼.webp"
+  },
+  {
+    "id": 322,
+    "name": "月牙雪熊",
+    "types": [
+      "冰",
+      "幻"
+    ],
+    "hp": 126,
+    "attack": 97,
+    "defense": 141,
+    "sp_attack": 39,
+    "sp_defense": 103,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/322_月牙雪熊.webp"
+  },
+  {
+    "id": 323,
+    "name": "嗜光嗡嗡",
+    "types": [
+      "恶",
+      "光"
+    ],
+    "hp": 74,
+    "attack": 91,
+    "defense": 57,
+    "sp_attack": 91,
+    "sp_defense": 100,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/323_嗜光嗡嗡.webp"
+  },
+  {
+    "id": 324,
+    "name": "窃光蚊",
+    "types": [
+      "恶",
+      "光"
+    ],
+    "hp": 93,
+    "attack": 113,
+    "defense": 71,
+    "sp_attack": 113,
+    "sp_defense": 125,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/324_窃光蚊.webp"
+  },
+  {
+    "id": 325,
+    "name": "柴渣虫",
+    "types": [
+      "火",
+      "草"
+    ],
+    "hp": 108,
+    "attack": 96,
+    "defense": 82,
+    "sp_attack": 38,
+    "sp_defense": 58,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/325_柴渣虫.webp"
+  },
+  {
+    "id": 326,
+    "name": "燃薪虫",
+    "types": [
+      "火",
+      "草"
+    ],
+    "hp": 135,
+    "attack": 120,
+    "defense": 103,
+    "sp_attack": 48,
+    "sp_defense": 73,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/326_燃薪虫.webp"
+  },
+  {
+    "id": 327,
+    "name": "空空颅",
+    "types": [
+      "幽"
+    ],
+    "hp": 70,
+    "attack": 7,
+    "defense": 54,
+    "sp_attack": 37,
+    "sp_defense": 64,
+    "speed": 48,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/327_空空颅.webp"
+  },
+  {
+    "id": 328,
+    "name": "夜宿颅",
+    "types": [
+      "幽"
+    ],
+    "hp": 94,
+    "attack": 9,
+    "defense": 72,
+    "sp_attack": 49,
+    "sp_defense": 85,
+    "speed": 64,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/328_夜宿颅.webp"
+  },
+  {
+    "id": 329,
+    "name": "夜枭",
+    "types": [
+      "幽"
+    ],
+    "hp": 117,
+    "attack": 10,
+    "defense": 90,
+    "sp_attack": 61,
+    "sp_defense": 106,
+    "speed": 80,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/329_夜枭.webp"
+  },
+  {
+    "id": 330,
+    "name": "粉粉星",
+    "types": [
+      "电",
+      "幻"
+    ],
+    "hp": 93,
+    "attack": 54,
+    "defense": 57,
+    "sp_attack": 102,
+    "sp_defense": 101,
+    "speed": 88,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/330_粉粉星.webp"
+  },
+  {
+    "id": 331,
+    "name": "小皮球",
+    "types": [
+      "电",
+      "幻"
+    ],
+    "hp": 116,
+    "attack": 68,
+    "defense": 71,
+    "sp_attack": 127,
+    "sp_defense": 126,
+    "speed": 110,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/331_小皮球.webp"
+  },
+  {
+    "id": 332,
+    "name": "贝瑟",
+    "types": [
+      "机械",
+      "火"
+    ],
+    "hp": 79,
+    "attack": 46,
+    "defense": 51,
+    "sp_attack": 78,
+    "sp_defense": 98,
+    "speed": 33,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/332_贝瑟.webp"
+  },
+  {
+    "id": 333,
+    "name": "贝加尔",
+    "types": [
+      "机械",
+      "火"
+    ],
+    "hp": 105,
+    "attack": 61,
+    "defense": 68,
+    "sp_attack": 104,
+    "sp_defense": 130,
+    "speed": 44,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/333_贝加尔.webp"
+  },
+  {
+    "id": 334,
+    "name": "贝古斯",
+    "types": [
+      "机械",
+      "火"
+    ],
+    "hp": 132,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 130,
+    "sp_defense": 163,
+    "speed": 55,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/334_贝古斯.webp"
+  },
+  {
+    "id": 335,
+    "name": "粉星仔",
+    "types": [
+      "幻"
+    ],
+    "hp": 80,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 119,
+    "sp_defense": 102,
+    "speed": 92,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/335_粉星仔.webp"
+  },
+  {
+    "id": 336,
+    "name": "粉耳星兔",
+    "types": [
+      "幻"
+    ],
+    "hp": 100,
+    "attack": 79,
+    "defense": 73,
+    "sp_attack": 148,
+    "sp_defense": 127,
+    "speed": 115,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/336_粉耳星兔.webp"
+  },
+  {
+    "id": 337,
+    "name": "落陨星兔",
+    "types": [
+      "幻",
+      "幽"
+    ],
+    "hp": 93,
+    "attack": 61,
+    "defense": 87,
+    "sp_attack": 125,
+    "sp_defense": 141,
+    "speed": 130,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/337_落陨星兔.webp"
+  },
+  {
+    "id": 338,
+    "name": "布瓜蝌",
+    "types": [
+      "幻"
+    ],
+    "hp": 91,
+    "attack": 84,
+    "defense": 81,
+    "sp_attack": 35,
+    "sp_defense": 55,
+    "speed": 96,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/338_布瓜蝌.webp"
+  },
+  {
+    "id": 339,
+    "name": "上岸蛙",
+    "types": [
+      "幻"
+    ],
+    "hp": 114,
+    "attack": 106,
+    "defense": 101,
+    "sp_attack": 44,
+    "sp_defense": 69,
+    "speed": 120,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/339_上岸蛙.webp"
+  },
+  {
+    "id": 340,
+    "name": "火红尾",
+    "types": [
+      "火"
+    ],
+    "hp": 67,
+    "attack": 56,
+    "defense": 70,
+    "sp_attack": 129,
+    "sp_defense": 89,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/340_火红尾.webp"
+  },
+  {
+    "id": 341,
+    "name": "雅丹鬃",
+    "types": [
+      "火"
+    ],
+    "hp": 83,
+    "attack": 70,
+    "defense": 88,
+    "sp_attack": 162,
+    "sp_defense": 111,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/341_雅丹鬃.webp"
+  },
+  {
+    "id": 342,
+    "name": "春团",
+    "types": [
+      "草"
+    ],
+    "hp": 48,
+    "attack": 51,
+    "defense": 65,
+    "sp_attack": 57,
+    "sp_defense": 57,
+    "speed": 63,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/342_春团.webp"
+  },
+  {
+    "id": 343,
+    "name": "春兔",
+    "types": [
+      "草"
+    ],
+    "hp": 63,
+    "attack": 68,
+    "defense": 87,
+    "sp_attack": 76,
+    "sp_defense": 77,
+    "speed": 84,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/343_春兔.webp"
+  },
+  {
+    "id": 344,
+    "name": "春花兔",
+    "types": [
+      "草"
+    ],
+    "hp": 79,
+    "attack": 85,
+    "defense": 103,
+    "sp_attack": 95,
+    "sp_defense": 90,
+    "speed": 105,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/344_春花兔.webp"
+  },
+  {
+    "id": 345,
+    "name": "幽星光",
+    "types": [
+      "幻"
+    ],
+    "hp": 49,
+    "attack": 21,
+    "defense": 48,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 75,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/345_幽星光.webp"
+  },
+  {
+    "id": 346,
+    "name": "曜星光",
+    "types": [
+      "幻",
+      "翼"
+    ],
+    "hp": 65,
+    "attack": 28,
+    "defense": 64,
+    "sp_attack": 84,
+    "sp_defense": 84,
+    "speed": 100,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/346_曜星光.webp"
+  },
+  {
+    "id": 347,
+    "name": "暮星辰",
+    "types": [
+      "幻",
+      "翼"
+    ],
+    "hp": 81,
+    "attack": 35,
+    "defense": 80,
+    "sp_attack": 106,
+    "sp_defense": 105,
+    "speed": 125,
+    "evolves_from": null,
+    "evolves_to": [],
+    "sprite_path": "assets/sprites/347_暮星辰.webp"
+  }
+]
