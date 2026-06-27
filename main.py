@@ -1,5 +1,5 @@
 """
-洛克王国 PvP 实时工具 — 暖色 · 无边框 · 三栏战斗
+洛克王国 PvP 实时工具 — 暖色 · 无边框 · 四栏战斗
 """
 
 import math, json, tkinter as tk
@@ -12,6 +12,29 @@ from type_chart import (get_effectiveness, type_label,
 
 S_UI = ["体力","物攻","物防","魔攻","魔防","速度"]
 
+# PyInstaller 打包后 _MEIPASS 指向 _internal 目录
+import sys as _sys
+if getattr(_sys, 'frozen', False):
+    BASE = Path(_sys._MEIPASS)
+else:
+    BASE = Path(__file__).resolve().parent
+CONFIG_PATH = BASE/"data"/"configs.json"
+SETTINGS_PATH = BASE/"data"/"settings.json"
+
+def _load_settings() -> dict:
+    """加载全局设置"""
+    if not SETTINGS_PATH.exists(): return {}
+    try:
+        with open(SETTINGS_PATH,"r",encoding="utf-8") as f:
+            return json.load(f)
+    except: return {}
+
+def _save_settings(s:dict):
+    """保存全局设置"""
+    SETTINGS_PATH.parent.mkdir(parents=True,exist_ok=True)
+    with open(SETTINGS_PATH,"w",encoding="utf-8") as f:
+        json.dump(s,f,ensure_ascii=False,indent=2)
+
 # ── 双主题 ──
 THEMES = {
     "warm": {"BG":"#ebe4d8","BG2":"#f3efe8","BG3":"#fdfbf7","TX":"#3d3226","TX_D":"#9b8b7a",
@@ -22,6 +45,10 @@ THEMES = {
 CFG = {"theme":"warm","level":60,"max_power":1000,"iv_val":10,"nat_mult":1.2,
        "hp_a":1.7,"hp_b":3,"hp_c":70,"hp_d":100,"st_a":1.1,"st_b":3,"st_c":10,"st_d":50,
        "img_size":96,"auto_atk_diff":20,"speed_iv_thresh":120,"atk_iv_diff":10,"bar_purple":120}
+
+# 从持久化设置加载主题
+_stored=_load_settings()
+if "theme" in _stored: CFG["theme"]=_stored["theme"]
 
 # ═══════════════════════════════════════════════════════════
 _t=THEMES.get(CFG.get("theme","warm"),THEMES["warm"])
@@ -35,17 +62,11 @@ TCOL = {"普通":"#b8b0a0","草":"#4caf50","火":"#e53935","水":"#1e88e5","光"
 def _lc(): return (CFG["level"]*0.45+10)/41
 
 NATS = [("无",None),("加物攻","attack"),("加物防","defense"),
-        ("加魔攻","sp_attack"),("加魔防","sp_defense"),("加速度","speed")]
+        ("加魔攻","sp_attack"),("加魔防","sp_defense"),("加速度","speed"),
+        ("加体力","hp")]
 NAT_HINT = {"attack":"物攻×1.2","defense":"物防×1.2","sp_attack":"魔攻×1.2",
-            "sp_defense":"魔防×1.2","speed":"速度×1.2"}
+            "sp_defense":"魔防×1.2","speed":"速度×1.2","hp":"体力×1.2"}
 
-# PyInstaller 打包后 _MEIPASS 指向 _internal 目录
-import sys as _sys
-if getattr(_sys, 'frozen', False):
-    BASE = Path(_sys._MEIPASS)
-else:
-    BASE = Path(__file__).resolve().parent
-CONFIG_PATH = BASE/"data"/"configs.json"
 PET_CONFIGS:dict = {}  # 精灵保存配置
 
 def _load_pet_configs() -> dict:
@@ -69,13 +90,13 @@ def save_configs(cfg:dict):
         json.dump(sorted_cfg,f,ensure_ascii=False,indent=2)
 
 # ═══════════════════════════════════════════════════════════
-def calc_hp(b,i): return round((CFG["hp_a"]*(b+CFG["hp_b"]*i)+CFG["hp_c"]))+CFG["hp_d"]
+def calc_hp(b,i,n=1.0): return round((CFG["hp_a"]*(b+CFG["hp_b"]*i)+CFG["hp_c"])*n)+CFG["hp_d"]
 def calc_st(b,i,n=1.0): return round((CFG["st_a"]*(b+CFG["st_b"]*i)+CFG["st_c"])*n)+CFG["st_d"]
 
 def calc_all(pet,iv_map,nk):
-    nm={k:(CFG["nat_mult"] if k==nk and k!="hp" else 1.0) for k in STAT_KEYS}
+    nm={k:(CFG["nat_mult"] if k==nk else 1.0) for k in STAT_KEYS}
     iv=CFG["iv_val"]
-    return {k:(calc_hp(b,iv if iv_map.get(k) else 0) if k=="hp"
+    return {k:(calc_hp(b,iv if iv_map.get(k) else 0,nm[k]) if k=="hp"
               else calc_st(b,iv if iv_map.get(k) else 0,nm[k]))
             for k,b in [(k,getattr(pet,k)) for k in STAT_KEYS]}
 
@@ -84,11 +105,47 @@ def min_power(atk,df,hp):
     def dmg(p): return math.floor(round(atk*p*LC)/max(df,1))
     if dmg(MP)<hp: return None
     lo,hi=1,MP
-    while lo<hi: m=(lo+hi)//2; (hi:=m) if dmg(m)>=hp else (lo:=m+1)
+    while lo<hi:
+        m=(lo+hi)//2
+        if dmg(m)>=hp: hi=m
+        else: lo=m+1
     return lo
 
 def power_damage(atk,df,pwr):
     return math.floor(round(atk*pwr*_lc())/max(df,1))
+
+def reverse_attack(dmg,df,pwr):
+    """反推攻击力：给定伤害、防御、威力，返回攻击力范围 (min,max) 或 None"""
+    if dmg<=0 or pwr<=0: return None
+    LC=_lc(); df=max(df,1)
+    def _d(a): return math.floor(round(a*pwr*LC)/df)
+    lo,hi=1,9999
+    while lo<hi:
+        m=(lo+hi)//2
+        if _d(m)>=dmg: hi=m
+        else: lo=m+1
+    if _d(lo)!=dmg: return None
+    lo2,hi2=lo,9999
+    while lo2<hi2:
+        m=(lo2+hi2+1)//2
+        if _d(m)<=dmg: lo2=m
+        else: hi2=m-1
+    return (lo,lo2)
+
+def precalc_scenarios(pet,iv_val,nat_mult):
+    """预计算精灵所有属性的4种加成场景"""
+    r={}
+    for key,base in [("attack",pet.attack),("sp_attack",pet.sp_attack),
+                      ("defense",pet.defense),("sp_defense",pet.sp_defense),
+                      ("speed",pet.speed)]:
+        r[key]={
+            "none":calc_st(base,0,1.0),
+            "iv":calc_st(base,iv_val,1.0),
+            "nat":calc_st(base,0,nat_mult),
+            "both":calc_st(base,iv_val,nat_mult),
+        }
+    r["hp"]={"none":calc_hp(pet.hp,0),"iv":calc_hp(pet.hp,iv_val)}
+    return r
 
 def auto_type(pet):
     d=CFG["auto_atk_diff"]
@@ -282,7 +339,7 @@ class PetPanel:
         self.nat_om.pack(side=tk.LEFT,padx=6)
         self.nat_hint=L(nr,"",fg=accent,sz=10,b=True,bg=BG2); self.nat_hint.pack(side=tk.LEFT,padx=8)
         # 保存按钮
-        self._save_btn=tk.Label(nr,text="💾",bg=BG2,fg=TX_D,font=("Microsoft YaHei",10),cursor="hand2")
+        self._save_btn=tk.Label(nr,text="存",bg=BG2,fg=TX_D,font=("Microsoft YaHei",10),cursor="hand2")
         self._save_btn.pack(side=tk.RIGHT,padx=(0,4))
         self._save_btn.bind("<Button-1>",lambda e:self._save_config())
         self._save_btn.bind("<Enter>",lambda e:self._save_btn.config(fg=accent))
@@ -406,7 +463,7 @@ class PetPanel:
             bar_color = "#9c27b0" if bases[i]>CFG["bar_purple"] else self.accent
             if w: bar.create_rectangle(0,0,w,bar_h,fill=bar_color,outline="")
             im=" ★" if iv_map.get(key) else ""
-            nm=1.2 if (nk==key and key!="hp") else 1.0; ns=f" ×{nm:.1f}" if nm!=1.0 else ""
+            nm=1.2 if (nk==key) else 1.0; ns=f" ×{nm:.1f}" if nm!=1.0 else ""
             L(row,f"→{stats[key]}{im}{ns}",
               fg="#8d6e63" if iv_map.get(key) else TX,sz=9,b=True,bg=BG2).pack(side=tk.LEFT,padx=(6,0))
         if self.side=="def":
@@ -450,7 +507,7 @@ class PetPanel:
 
 
 # ═══════════════════════════════════════════════════════════
-# 战斗面板 — 三栏
+# 战斗面板 — 四栏
 # ═══════════════════════════════════════════════════════════
 class BattlePanel:
     def __init__(self,parent,atk_p,def_p):
@@ -481,19 +538,28 @@ class BattlePanel:
                   relief=tk.FLAT,activebackground="#b0a090",
                   command=self.refresh).pack(side=tk.RIGHT,ipadx=10,ipady=4)
 
-        # 三栏
+        # 四栏
         cols=tk.Frame(f,bg=BG2); cols.pack(fill=tk.BOTH,expand=True,pady=(4,0))
-        for i in range(3): cols.grid_columnconfigure(i,weight=1)
+        for i in range(4): cols.grid_columnconfigure(i,weight=1)
         cols.grid_rowconfigure(0,weight=1)
 
-        self.c1=tk.Frame(cols,bg=BG2); self.c1.grid(row=0,column=0,sticky="nsew",padx=(0,3))
-        self.c2=tk.Frame(cols,bg=BG2); self.c2.grid(row=0,column=1,sticky="nsew",padx=3)
-        self.c3=tk.Frame(cols,bg=BG2); self.c3.grid(row=0,column=2,sticky="nsew",padx=(3,0))
+        self.c1=tk.Frame(cols,bg=BG2); self.c1.grid(row=0,column=0,sticky="nsew",padx=(0,2))
+        self.c2=tk.Frame(cols,bg=BG2); self.c2.grid(row=0,column=1,sticky="nsew",padx=2)
+        self.c3=tk.Frame(cols,bg=BG2); self.c3.grid(row=0,column=2,sticky="nsew",padx=2)
+        self.c4=tk.Frame(cols,bg=BG2); self.c4.grid(row=0,column=3,sticky="nsew",padx=(2,0))
 
         # 威力输入(右栏) — 防抖
         self.pwr_var=tk.StringVar(value="")
         self._pwr_job=None
         self.pwr_var.trace_add("write",lambda *_:self._debounce_pwr())
+
+        # C4 反推输入
+        self.rev_dmg=tk.StringVar(value="")
+        self.rev_pwr=tk.StringVar(value="")
+
+        # 预计算缓存
+        self._pre_atk=None
+        self._pre_def=None
 
         self._refresh_job=None
         self._ph()
@@ -503,7 +569,7 @@ class BattlePanel:
         self._pwr_job=self.f.after(100,self._calc_power)
 
     def _ph(self):
-        for c in [self.c1,self.c2,self.c3]:
+        for c in [self.c1,self.c2,self.c3,self.c4]:
             for w in c.winfo_children(): w.destroy()
         L(self.c1,"请填入攻击方和防御方精灵",fg=TX_D,sz=11,anc=tk.CENTER,bg=BG2).pack(expand=True)
 
@@ -514,9 +580,9 @@ class BattlePanel:
         self._refresh_now()
 
     def _refresh_now(self):
-        for c in [self.c1,self.c2,self.c3]:
+        for c in [self.c1,self.c2,self.c3,self.c4]:
             for w in c.winfo_children(): w.destroy()
-        C1=self.c1; C2=self.c2; C3=self.c3
+        C1=self.c1; C2=self.c2; C3=self.c3; C4=self.c4
 
         ap=self.atk.pet; dp=self.df.pet
         if not ap or not dp: self._ph(); return
@@ -528,6 +594,10 @@ class BattlePanel:
         dh=max(1,int(dh_full*dh_pct))
         al="物攻" if phys else "魔攻"; dl="物防" if phys else "魔防"
         sa=ast["speed"]; sd=dst["speed"]
+
+        # 预计算攻击方/防御方所有加成场景
+        self._pre_atk=precalc_scenarios(ap,CFG["iv_val"],CFG["nat_mult"])
+        self._pre_def=precalc_scenarios(dp,CFG["iv_val"],CFG["nat_mult"])
 
         # ═══ C1: 系别 + 能力 ═══
         # 系别
@@ -611,6 +681,38 @@ class BattlePanel:
         self.pwr_result.pack(fill=tk.X,pady=(8,0))
         self._calc_power()
 
+        # ═══ C4: 反推攻击 ═══
+        rv=self._card(C4); rv.pack(fill=tk.BOTH,expand=True,pady=(0,3))
+        L(rv,"反推攻击数值",fg=AC["btl"],sz=11,b=True,bg=BG3).pack(anchor=tk.W,padx=8,pady=(8,4))
+        i4=tk.Frame(rv,bg=BG3); i4.pack(fill=tk.X,padx=8,pady=(0,8))
+
+        L(i4,f"攻击类型: {al}→{dl}",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W)
+        L(i4,f"防御方{dl}: {dd}",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W,pady=(2,0))
+
+        # 伤害输入
+        df4=tk.Frame(i4,bg=BG3); df4.pack(fill=tk.X,pady=(8,0))
+        L(df4,"造成伤害:",fg=TX,sz=10,bg=BG3).pack(side=tk.LEFT)
+        tk.Entry(df4,textvariable=self.rev_dmg,bg=BG3,fg=TX,insertbackground=TX,
+                 font=("Microsoft YaHei",12,"bold"),width=5,relief=tk.FLAT,
+                 highlightbackground=HL,highlightthickness=1).pack(side=tk.LEFT,padx=4,ipady=4)
+
+        # 威力输入
+        pf4=tk.Frame(i4,bg=BG3); pf4.pack(fill=tk.X,pady=(4,0))
+        L(pf4,"显示威力:",fg=TX,sz=10,bg=BG3).pack(side=tk.LEFT)
+        tk.Entry(pf4,textvariable=self.rev_pwr,bg=BG3,fg=TX,insertbackground=TX,
+                 font=("Microsoft YaHei",12,"bold"),width=5,relief=tk.FLAT,
+                 highlightbackground=HL,highlightthickness=1).pack(side=tk.LEFT,padx=4,ipady=4)
+
+        # 计算按钮
+        tk.Button(i4,text="计算",bg=AC["btl"],fg="#fff",
+                  font=("Microsoft YaHei",10,"bold"),relief=tk.FLAT,
+                  activebackground=AC["btl"],padx=12,pady=2,
+                  command=lambda:self._calc_reverse(phys,dd,al,dl)).pack(pady=(8,0))
+
+        # 结果区
+        self.rev_result=tk.Frame(i4,bg=BG3)
+        self.rev_result.pack(fill=tk.X,pady=(8,0))
+
     def _update_atk_btns(self):
         sel=self.atk_type.get()
         for val,btn in self._atk_btns.items():
@@ -647,6 +749,53 @@ class BattlePanel:
         if mp_full and mp_full!=mp:
             L(self.pwr_result,f"(满血需≥{mp_full}威力秒杀)",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W)
 
+    def _calc_reverse(self,phys,dd,al,dl):
+        """反推攻击力并对照预计算数值进行推测"""
+        for w in self.rev_result.winfo_children(): w.destroy()
+        try:
+            dmg=int(self.rev_dmg.get())
+            pwr=int(self.rev_pwr.get())
+        except:
+            L(self.rev_result,"请输入整数伤害和威力",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W)
+            return
+        if dmg<=0 or pwr<=0:
+            L(self.rev_result,"伤害和威力须>0",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W)
+            return
+        r=reverse_attack(dmg,dd,pwr)
+        if r is None:
+            L(self.rev_result,f"无法反推：无攻击力可造成伤害{dmg}",fg="#c0392b",sz=10,bg=BG3).pack(anchor=tk.W)
+            return
+        atk_lo,atk_hi=r
+        # 显示反推结果
+        if atk_lo==atk_hi:
+            L(self.rev_result,f"反推{al}: {atk_lo}",fg=AC["atk"],sz=14,b=True,bg=BG3).pack(anchor=tk.W)
+        else:
+            L(self.rev_result,f"反推{al}: {atk_lo} ~ {atk_hi}",fg=AC["atk"],sz=14,b=True,bg=BG3).pack(anchor=tk.W)
+        # 对照预计算数值
+        if self._pre_atk is None: return
+        atk_key="attack" if phys else "sp_attack"
+        pre=self._pre_atk.get(atk_key,{})
+        L(self.rev_result,"",fg=TX_D,sz=4,bg=BG3).pack()
+        L(self.rev_result,f"攻击方{al}可能数值:",fg=TX_D,sz=9,bg=BG3).pack(anchor=tk.W,pady=(4,0))
+        labels=[("无加成","none"),("仅个体","iv"),("仅性格","nat"),("个体+性格","both")]
+        matched=[]
+        for lbl,key in labels:
+            val=pre.get(key)
+            if val is None: continue
+            in_range=atk_lo<=val<=atk_hi
+            mark=" ✓" if in_range else ""
+            c=AC["atk"] if in_range else TX_D
+            L(self.rev_result,f"  {lbl}: {val}{mark}",fg=c,sz=10,b=in_range,bg=BG3).pack(anchor=tk.W)
+            if in_range: matched.append(lbl)
+        L(self.rev_result,"",fg=TX_D,sz=2,bg=BG3).pack()
+        if matched:
+            L(self.rev_result,f"推测: {' / '.join(matched)}",fg=AC["atk"],sz=11,b=True,bg=BG3).pack(anchor=tk.W)
+        else:
+            mid=(atk_lo+atk_hi)/2
+            best=min(labels,key=lambda x:abs(pre.get(x[1],0)-mid))
+            lbl,key=best
+            L(self.rev_result,f"推测: 接近 {lbl} (偏差{mid-pre[key]:+.0f})",fg="#e67e22",sz=10,bg=BG3).pack(anchor=tk.W)
+
 
 # ═══════════════════════════════════════════════════════════
 # 设置窗口
@@ -656,12 +805,12 @@ class SettingsWindow(tk.Toplevel):
         super().__init__(parent)
         self.title("设置与更多"); self.configure(bg=BG2)
         self.resizable(False,False); self.transient(parent); self.grab_set()
-        self.geometry("480x360")
+        self.geometry("540x420")
 
         # 左栏
         left=tk.Frame(self,bg=BG,width=110); left.pack(side=tk.LEFT,fill=tk.Y)
         left.pack_propagate(False)
-        self._pages={}; self._frames={}
+        self._pages={}; self._frames={}; self._inners={}
         nav=tk.Listbox(left,bg=BG3,fg=TX,selectbackground=AC["btl"],
                        selectforeground="#fff",font=("Microsoft YaHei",11),
                        relief=tk.FLAT,bd=0,highlightthickness=0,exportselection=False)
@@ -673,19 +822,37 @@ class SettingsWindow(tk.Toplevel):
         nav.bind("<MouseWheel>",lambda e: nav.yview_scroll(-1*(e.delta//120),"units"))
         nav.selection_set(0)
 
-        # 右栏
+        # 右栏 — 每页一个可滚动容器
         right=tk.Frame(self,bg=BG2); right.pack(side=tk.LEFT,fill=tk.BOTH,expand=True)
         for key in ["disp","help","about"]:
-            f=tk.Frame(right,bg=BG2); self._frames[key]=f
+            outer=tk.Frame(right,bg=BG2)
+            cv=tk.Canvas(outer,bg=BG2,highlightthickness=0)
+            sb=tk.Scrollbar(outer,orient=tk.VERTICAL,command=cv.yview)
+            inner=tk.Frame(cv,bg=BG2)
+            inner.bind("<Configure>",lambda e,cv=cv: cv.configure(scrollregion=cv.bbox("all")))
+            win=cv.create_window((0,0),window=inner,anchor=tk.NW)
+            cv.configure(yscrollcommand=sb.set)
+            # 让内部frame宽度跟随canvas
+            def _on_cv_conf(cv=cv,win=win):
+                cv.itemconfig(win,width=cv.winfo_width())
+            cv.bind("<Configure>",lambda e,cv=cv,fn=_on_cv_conf: fn())
+            # 鼠标滚轮
+            def _on_wheel(e,cv=cv):
+                cv.yview_scroll(-1*(e.delta//120),"units")
+            cv.bind("<MouseWheel>",_on_wheel)
+            cv.pack(side=tk.LEFT,fill=tk.BOTH,expand=True)
+            sb.pack(side=tk.RIGHT,fill=tk.Y)
+            self._frames[key]=outer
+            self._inners[key]=inner
         self._build_disp(); self._build_help(); self._build_about()
-        self._frames["disp"].pack(fill=tk.BOTH,expand=True,padx=8,pady=8)
+        self._frames["disp"].pack(fill=tk.BOTH,expand=True,padx=4,pady=4)
 
     def _on_nav(self,e):
         sel=self._nav().curselection()
         if not sel: return
         key=self._pages.get(sel[0])
         for k,f in self._frames.items(): f.pack_forget()
-        self._frames[key].pack(fill=tk.BOTH,expand=True,padx=8,pady=8)
+        self._frames[key].pack(fill=tk.BOTH,expand=True,padx=4,pady=4)
 
     def _nav(self):
         for w in self.winfo_children():
@@ -694,10 +861,10 @@ class SettingsWindow(tk.Toplevel):
                     if isinstance(c,tk.Listbox): return c
 
     def _build_disp(self):
-        f=self._frames["disp"]
+        f=self._inners["disp"]
         L(f,"主题配色",fg=AC["btl"],sz=12,b=True,bg=BG2).pack(anchor=tk.W,pady=(0,12))
         self._theme_var=tk.StringVar(value=CFG.get("theme","warm"))
-        for val,label in [("warm","🟫 暖米色"),("dark","⬛ 深色模式")]:
+        for val,label in [("warm","◆ 暖米色"),("dark","◇ 深色模式")]:
             b=tk.Label(f,text=label,bg=BG3,fg=TX,font=("Microsoft YaHei",11),padx=16,pady=8,cursor="hand2")
             b.pack(fill=tk.X,pady=3)
             b.bind("<Button-1>",lambda e,v=val: self._theme_var.set(v) or self._update_theme_btns())
@@ -723,26 +890,27 @@ class SettingsWindow(tk.Toplevel):
                 else: b.config(bg=BG3,fg=TX)
 
     def _build_help(self):
-        f=self._frames["help"]
+        f=self._inners["help"]
         L(f,"使用说明",fg=AC["btl"],sz=12,b=True,bg=BG2).pack(anchor=tk.W,pady=(0,8))
         tips = [
-            ("🔍 搜索","输入名称/编号/拼音首字母搜索精灵，选中后点击填入按钮"),
-            ("⭐ 保存配置","调整个体和性格后点击💾即可保存，下次填入自动恢复，已保存精灵带★标记"),
-            ("🔄 互换","点击⇄按钮交换攻击方与防御方，个体/性格/血量一并互换算"),
-            ("📊 默认值","填入精灵自动预设：体力个体✓、攻向个体✓（双刀差值≤10跳过）、速度≥120预设速度个体+性格"),
-            ("🎚 血量","防御方面板拖动滑块调整当前血量%，秒杀计算基于百分比血量"),
-            ("🔮 攻击类型","物攻≥魔攻+20自动选物理，反之选魔法，也可手动切换"),
-            ("💾 主题","显示页切换暖米色/深色模式，重启后生效"),
-            ("🧮 威力计算","左侧输入任意显示威力，右侧实时显示伤害和HP%占比"),
+            (">> 搜索","输入名称/编号/拼音首字母搜索精灵，选中后点击填入按钮"),
+            ("*  保存配置","调整个体和性格后点击存盘按钮即可保存，下次填入自动恢复，已保存精灵带★标记"),
+            ("<> 互换","点击交换按钮交换攻击方与防御方，个体/性格/血量一并互换算"),
+            ("[] 默认值","填入精灵自动预设：体力个体✓、攻向个体✓（双刀差值≤10跳过）、速度≥120预设速度个体+性格"),
+            ("-- 血量","防御方面板拖动滑块调整当前血量%，秒杀计算基于百分比血量"),
+            ("** 攻击类型","物攻≥魔攻+20自动选物理，反之选魔法，也可手动切换"),
+            ("## 主题","显示页切换暖米色/深色模式，重启后生效"),
+            ("== 威力计算","C3输入任意显示威力，实时显示伤害和HP%占比；C4反推攻击力"),
+            ("!! 重要提示","游戏中的「显示威力」已包含增益/减益修正和系别克制倍率，本工具默认不做这些计算。请用户自行根据增益等级和系别关系反推实际基础威力，再填入工具进行伤害估算。"),
         ]
         for title,desc in tips:
             L(f,title,fg=TX,sz=10,b=True,bg=BG2).pack(anchor=tk.W,pady=(8,0))
-            L(f,desc,fg=TX_D,sz=9,bg=BG2,wraplength=300,justify=tk.LEFT).pack(anchor=tk.W,pady=(1,0))
+            L(f,desc,fg=TX_D,sz=9,bg=BG2,wraplength=380,justify=tk.LEFT).pack(anchor=tk.W,pady=(1,0))
 
     def _build_about(self):
-        f=self._frames["about"]
+        f=self._inners["about"]
         L(f,"洛克王国 PvP 实时工具",fg=AC["btl"],sz=14,b=True,bg=BG2).pack(anchor=tk.W,pady=(0,4))
-        L(f,"版本 1.0  ·  2026-06-27",fg=TX_D,sz=10,bg=BG2).pack(anchor=tk.W)
+        L(f,"版本 1.1  ·  2026-06-27",fg=TX_D,sz=10,bg=BG2).pack(anchor=tk.W)
         L(f,"",sz=4,bg=BG2).pack()
         L(f,"基于种族值、个体值、性格修正实时计算能力值，",fg=TX,sz=10,bg=BG2).pack(anchor=tk.W)
         L(f,"反推一击秒杀所需最小显示威力。",fg=TX,sz=10,bg=BG2).pack(anchor=tk.W)
@@ -755,6 +923,7 @@ class SettingsWindow(tk.Toplevel):
 
     def _save(self):
         CFG["theme"]=self._theme_var.get()
+        _save_settings({"theme":CFG["theme"]})
         self.destroy()
 
 
@@ -763,17 +932,23 @@ class App:
     def __init__(self):
         self.root=tk.Tk()
         self.root.title("洛克王国 PvP 实时工具")
-        self.root.geometry("1340x880")
+        self.root.geometry("1540x880")
         self.root.configure(bg=BG)
-        self.root.minsize(1100,700)
+        self.root.minsize(1300,700)
         self.root.update_idletasks()
         sw=self.root.winfo_screenwidth(); sh=self.root.winfo_screenheight()
-        self.root.geometry(f"1340x880+{(sw-1340)//2}+{(sh-880)//2}")
+        self.root.geometry(f"1540x880+{(sw-1540)//2}+{(sh-880)//2}")
 
         self.db=PetDatabase()
         global PET_CONFIGS; PET_CONFIGS=_load_pet_configs()
 
-        top=tk.Frame(self.root,bg=BG)
+        # ── 左右分栏 ──
+        body=tk.Frame(self.root,bg=BG); body.pack(fill=tk.BOTH,expand=True)
+
+        # 左侧：原有全部内容
+        left=tk.Frame(body,bg=BG); left.pack(side=tk.LEFT,fill=tk.BOTH,expand=True)
+
+        top=tk.Frame(left,bg=BG)
         top.pack(fill=tk.BOTH,expand=True,padx=(4,0),pady=(4,0))
         top.grid_columnconfigure(0,minsize=220)
         top.grid_columnconfigure(1,weight=1)
@@ -800,14 +975,65 @@ class App:
         self.def_panel=PetPanel(df,self.db,"def",AC["def"],
                                  on_change=lambda:self._on_change())
 
-        bottom=tk.Frame(self.root,bg=BG2,height=370); bottom.pack(fill=tk.X,side=tk.BOTTOM,padx=4,pady=(4,4))
+        bottom=tk.Frame(left,bg=BG2,height=370); bottom.pack(fill=tk.X,side=tk.BOTTOM,padx=4,pady=(4,4))
         bottom.pack_propagate(False)
         self.battle=BattlePanel(bottom,self.atk_panel,self.def_panel)
 
-        self.status=L(self.root,
+        self.status=L(left,
                       f" 就绪 | {self.db.distinct_count}种 {self.db.count}形态",
                       fg=TX_D,sz=9,bg=BG)
         self.status.pack(fill=tk.X,side=tk.BOTTOM,padx=4,pady=(0,2))
+
+        # ── 右侧：对战备忘录 ──
+        memo_w=180
+        memo_frame=tk.Frame(body,bg=BG2,width=memo_w)
+        memo_frame.pack(side=tk.RIGHT,fill=tk.Y,padx=(2,4),pady=4)
+        memo_frame.pack_propagate(False)
+
+        # 标题栏 + 清空按钮
+        mh=tk.Frame(memo_frame,bg=BG2); mh.pack(fill=tk.X,pady=(6,4))
+        L(mh,"对战备忘录",fg=AC["btl"],sz=11,b=True,bg=BG2).pack(side=tk.LEFT,padx=(8,0))
+        tk.Button(mh,text="清空",bg="#b0a090",fg="#fff",
+                  font=("Microsoft YaHei",9),relief=tk.FLAT,
+                  activebackground="#b0a090",padx=8,pady=2,
+                  command=self._clear_memo).pack(side=tk.RIGHT,padx=(0,8))
+
+        # 文本框 + 滚动条
+        mtf=tk.Frame(memo_frame,bg=BG2); mtf.pack(fill=tk.BOTH,expand=True,padx=4,pady=(0,6))
+        self.memo_text=tk.Text(mtf,bg=BG3,fg=TX,insertbackground=TX,
+                                font=("Microsoft YaHei",10),wrap=tk.WORD,
+                                relief=tk.FLAT,highlightthickness=0,
+                                padx=8,pady=8,width=16)
+        memo_sb=tk.Scrollbar(mtf,orient=tk.VERTICAL,command=self.memo_text.yview)
+        self.memo_text.configure(yscrollcommand=memo_sb.set)
+        self.memo_text.pack(side=tk.LEFT,fill=tk.BOTH,expand=True)
+        memo_sb.pack(side=tk.RIGHT,fill=tk.Y)
+
+        # 加载已保存的备忘录
+        memo_content=_load_settings().get("memo","")
+        if memo_content:
+            self.memo_text.insert("1.0",memo_content)
+
+        # 保存：输入防抖 + 关闭时保存
+        self._memo_job=None
+        self.memo_text.bind("<KeyRelease>",lambda e:self._debounce_memo())
+        self.root.protocol("WM_DELETE_WINDOW",self._on_close)
+
+    def _debounce_memo(self):
+        if self._memo_job: self.root.after_cancel(self._memo_job)
+        self._memo_job=self.root.after(300,self._save_memo)
+
+    def _save_memo(self):
+        content=self.memo_text.get("1.0","end-1c")
+        s=_load_settings(); s["memo"]=content; _save_settings(s)
+
+    def _clear_memo(self):
+        self.memo_text.delete("1.0",tk.END)
+        self._save_memo()
+
+    def _on_close(self):
+        self._save_memo()
+        self.root.destroy()
 
     def _on_change(self): self.battle.refresh()
 
